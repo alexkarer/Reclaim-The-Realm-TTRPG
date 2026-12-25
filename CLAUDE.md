@@ -79,7 +79,7 @@ This is the authoritative data source. Both the Angular SPAs and the Foundry VTT
 
 ### Angular SPAs (rules-reference, npc-generator, travel-encounters)
 
-- Angular 19–21 depending on the app, with Bootstrap 5 + ng-bootstrap for UI
+- Angular 19–22 depending on the app, with Bootstrap 5 + ng-bootstrap for UI
 - Game data from `common_resources/` is imported directly into the app's `src/resources/` directory (via copy scripts or direct import)
 - Each app is independent with its own `angular.json` and `package.json`
 - `rules-reference` uses `npm run copy:assets` (`scripts/copy-assets.mjs`) to copy icons from `common_resources/assets/` and the local Foundry install, whose path is set as `installPath` in the git-ignored `foundry-vtt/reclaim-the-realm/foundry-config.yaml`

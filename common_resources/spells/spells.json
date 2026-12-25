@@ -580,7 +580,7 @@
         "teleportationSpells": [
             {
                 "name": "Cosmic Jump",
-                "tags": [ "Spell(1)", "Manipulation", "Teleporation" ],
+                "tags": [ "Spell(1)", "Manipulation", "Teleportation" ],
                 "components": "V (Incantation)",
                 "requirements": {
                     "requiredLevels": [], "requiredAttributes": [ ], "requiredPerks": [ ], 
@@ -594,7 +594,7 @@
             },
             {
                 "name": "Extradimensional Pocket",
-                "tags": [ "Spell(1)", "Manipulation", "Teleporation" ],
+                "tags": [ "Spell(1)", "Manipulation", "Teleportation" ],
                 "components": "V (Incantation), S, M (Pocket or container)",
                 "requirements": {
                     "requiredLevels": [], "requiredAttributes": [ ], "requiredPerks": [ ], 
@@ -608,7 +608,7 @@
             },
             {
                 "name": "Emergency Teleport",
-                "tags": [ "Spell(2)", "Manipulation", "Teleporation" ],
+                "tags": [ "Spell(2)", "Manipulation", "Teleportation" ],
                 "components": "V (Incantation)",
                 "requirements": {
                     "requiredLevels": [], "requiredAttributes": [ ], "requiredPerks": [ ], 

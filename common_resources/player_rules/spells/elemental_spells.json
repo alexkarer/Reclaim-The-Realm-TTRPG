@@ -466,7 +466,7 @@
         "name": "Earthquake TODO",
         "cost": { "ap": 6, "mp": 0, "mana": 20, "stamina": 0, "life": 0, "other": "" },
         "tags": [ "Spell(Elemental, Geomancy)" ],
-        "meta": { "iconPath": "icons/magic/earth/explosion-lava-stone-yellow.webpppp", "colour": "GREEN" },
+        "meta": { "iconPath": "icons/magic/earth/explosion-lava-stone-yellow.webp", "colour": "GREEN" },
         "requirements": { "requiredLevels": [ { "amount": 12, "levelType": "[SPELL LEVEL]" } ], "requiredAttributes": [ ], "requiredPerks": [ ], "otherRequirements": [ ] },
         "castingDifficulty": 25,
         "components": { "verbal": "Invocation", "somatic": "Gesture", "material": "TODO: something" },

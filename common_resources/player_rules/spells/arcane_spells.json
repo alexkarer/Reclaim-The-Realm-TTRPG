@@ -235,7 +235,7 @@
     {
         "name": "Cosmic Jump",
         "cost": { "ap": 1, "mp": 0, "mana": 1, "stamina": 0, "life": 0, "other": "" },
-        "tags": [ "Spell(Arcane, Teleporation)" ],
+        "tags": [ "Spell(Arcane, Teleportation)" ],
         "meta": { "iconPath": "icons/magic/movement/trail-streak-zigzag-teal.webp", "colour": "LIGHTPURPLE" },
         "requirements": { "requiredLevels": [ ], "requiredAttributes": [ ], "requiredPerks": [ ], "otherRequirements": [ ] },
         "castingDifficulty": 6,
@@ -288,7 +288,7 @@
     {
         "name": "Extradimensional Pocket",
         "cost": { "ap": 2, "mp": 0, "mana": 1, "stamina": 0, "life": 0, "other": "" },
-        "tags": [ "Spell(Arcane, Teleporation)" ],
+        "tags": [ "Spell(Arcane, Teleportation)" ],
         "meta": { "iconPath": "icons/magic/symbols/triangle-glow-purple.webp", "colour": "LIGHTPURPLE" },
         "requirements": { "requiredLevels": [ ], "requiredAttributes": [ ], "requiredPerks": [ ], "otherRequirements": [ ] },
         "castingDifficulty": 6,
@@ -341,7 +341,7 @@
     {
         "name": "Emergency Teleport",
         "cost": { "ap": 1, "mp": 0, "mana": 1, "stamina": 0, "life": 0, "other": "" },
-        "tags": [ "Spell(Arcane, Teleporation)", "[REACTION]" ],
+        "tags": [ "Spell(Arcane, Teleportation)", "[REACTION]" ],
         "meta": { "iconPath": "icons/magic/movement/abstract-ribbons-red-orange.webp", "colour": "LIGHTPURPLE" },
         "requirements": { "requiredLevels": [ ], "requiredAttributes": [ ], "requiredPerks": [ ], "otherRequirements": [ ] },
         "castingDifficulty": 6,

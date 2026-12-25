@@ -212,7 +212,7 @@
 
         "equipment_carrying_wielding_overview": "When you recieve an Equipment you can either choose to equip or carry it with you, however there are some restricitions to what and how much equipment you can carry and equip.",
 
-        "equipping_equipment": "If an quipment is not equipped you do not get access to any bonuses or abilities unless otherwise specified. Usually equipping Items requires the use of the [ABILITY;Interction - Regular] Ability so it is wise to come prepared for combat.",
+        "equipping_equipment": "If an equipment is not equipped you do not get access to any bonuses or abilities unless otherwise specified. Usually equipping Items requires the use of the [ABILITY;Interaction - Regular] Ability so it is wise to come prepared for combat.",
         "equipping_hand_restriction": "You can only equip one equipment in each hand, some equipments also require both hands to use certain abilities.",
         "armour_restriction": "You have to equip armour in order to gain access to it's bonuses and you can only equip one set of armour at the same time.",
         "wearable_restriction": "You can generally equip multiple wearables as long as they make sense together. Example: You can wear multiple rings or necklaces but only 1 set of boots.",
