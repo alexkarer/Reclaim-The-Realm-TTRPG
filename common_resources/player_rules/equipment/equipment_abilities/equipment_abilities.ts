@@ -1,9 +1,9 @@
-import { Ability, mapAction, parseAbilityColour } from "../../../shared/ability";
+import { Ability, mapAction, parseAbilityColour } from "../../../shared/Ability";
 import { mapIconPath } from "../../../shared/icons";
 import weaponAbilitiesJson from "./weapon_abilities.json";
 import otherEquipmentAbilitiesJson from "./other_equipment_abilities.json";
 import consumableAbilitiesJson from "./consumables_abilities.json";
-import { Technique } from "../../techniques/technique";
+import { Technique } from "../../techniques/Technique";
 
 export const EQUIPMENT_ABILITIES: Ability[] = [
     ...weaponAbilitiesJson.map(a => mapTechnique(a)),

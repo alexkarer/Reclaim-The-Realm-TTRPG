@@ -1,4 +1,4 @@
-import { TextElement } from "../shared/textElements";
+import { TextElement } from "../shared/TextElements";
 
 export class Equipment {
     name!: string;

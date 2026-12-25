@@ -9,6 +9,17 @@ existing ones and get more powerful in general.
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.1.4.
 
+## Icons
+
+Icons are not checked in under `public/assets`. Copy them once after cloning:
+
+1. Create `/foundry-vtt/reclaim-the-realm/foundry-config.yaml` pointing to your local Foundry VTT install (this file is git-ignored and also used by the Foundry module):
+   - Linux: `installPath: '/home/you/Applications/foundryvtt'`
+   - Windows: `installPath: 'C:\Program Files\Foundry Virtual Tabletop'`
+2. Run `npm run copy:assets`
+
+Without the config file only the icons from `common_resources` are copied.
+
 ## Development server
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.

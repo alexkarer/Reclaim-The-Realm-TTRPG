@@ -1,10 +1,10 @@
 import { Component, forwardRef, input } from '@angular/core';
-import { Ability, AbilityColour } from '../../../../../../common_resources/shared/ability';
+import { Ability, AbilityColour } from '../../../../../../common_resources/shared/Ability';
 import { RequirementsPrettierPipe } from '../../pipes/to-pretty-string';
 import { DynamicContentComponent } from '../../text-utils/dynamic-component-rendering/dynamic-content.component';
 import { TextProcessorPipe } from '../../text-utils/text-processor';
 import { TextElementsWithoutAbilityComponent } from '../../text-utils/text-elements-without-ability/text-elements-without-ability.component';
-import { Technique } from '../../../../../../common_resources/player_rules/techniques/technique';
+import { Technique } from '../../../../../../common_resources/player_rules/techniques/Technique';
 import { AbilityActionComponent } from "./ability-action/ability-action.component";
 import { NgbCollapse } from '@ng-bootstrap/ng-bootstrap';
 import { Spell } from '../../../../../../common_resources/player_rules/spells/spell';

@@ -1,4 +1,4 @@
-import { DurationUnit } from "../../../../../common_resources/shared/ability";
+import { DurationUnit } from "../../../../../common_resources/shared/Ability";
 
 export function formatDurationUnit(unit?: DurationUnit, durationAmount?: number): string {
     switch(unit) {

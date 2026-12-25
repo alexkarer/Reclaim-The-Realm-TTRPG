@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { ALL_TECHNIQUES, Technique } from '../../../../common_resources/player_rules/techniques/technique'
+import { ALL_TECHNIQUES, Technique } from '../../../../common_resources/player_rules/techniques/Technique'
 import { NgbDropdown, NgbDropdownItem, NgbDropdownMenu, NgbDropdownToggle, NgbTooltipModule } from '@ng-bootstrap/ng-bootstrap';
 import { FormsModule } from '@angular/forms';
 import { AbilityComponent } from "../shared/components/ability/ability.component";
-import { AbilityColour } from '../../../../common_resources/shared/ability';
+import { AbilityColour } from '../../../../common_resources/shared/Ability';
 
 @Component({
     selector: 'app-techniques-search',

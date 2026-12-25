@@ -1,4 +1,4 @@
-import { DamageType, parseDamageType } from "../../shared/damageType";
+import { DamageType, parseDamageType } from "../../shared/DamageType";
 import { Cost, Equipment } from "../equipment";
 
 export class Armour extends Equipment {

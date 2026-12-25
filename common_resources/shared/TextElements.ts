@@ -1,4 +1,4 @@
-import { AbilityOld } from "./ability";
+import { AbilityOld } from "./Ability";
 
 export type TextElement = 
 {

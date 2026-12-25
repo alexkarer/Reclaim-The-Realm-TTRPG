@@ -1,4 +1,4 @@
-import { Ability, mapAction, parseAbilityColour } from "../../shared/ability";
+import { Ability, mapAction, parseAbilityColour } from "../../shared/Ability";
 import { mapIconPath } from "../../shared/icons";
 import agilityTechniquesJson from "./agile_techniques.json";
 import brawlTechniquesJson from "./brawl_techniques.json";

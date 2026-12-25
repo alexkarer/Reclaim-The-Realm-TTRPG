@@ -1,4 +1,4 @@
-import { AbilityOld } from '../shared/ability';
+import { AbilityOld } from '../shared/Ability';
 
 import JsonSpellList from './spells.json'
 

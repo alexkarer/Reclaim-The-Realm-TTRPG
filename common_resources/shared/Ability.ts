@@ -1,5 +1,5 @@
-import { DamageType, parseDamageType } from "./damageType";
-import { TextElementWithoutAbility } from "./textElements";
+import { DamageType, parseDamageType } from "./DamageType";
+import { TextElementWithoutAbility } from "./TextElements";
 
 export class Ability {
     name!: string;
