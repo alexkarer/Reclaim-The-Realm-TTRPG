@@ -25,6 +25,7 @@ Status: **Decided** (current goal), **Proposed** (not agreed yet), **Open** (que
 - Players should not have to roll more than **5 dice other than d6 at once**. Most people only own several d6 and d20.
 - At levels 1-5 this should never happen in regular play. Exceptions from level 10 are fine (e.g. Dual Strike).
 - This includes pushed and upcast abilities. The second roll of a critical success counts separately, since the same dice can be rolled again.
+- Spells that would break the limit keep their own dice for the base damage and add d6 when upcast (e.g. Fire Breath: d8, then + 2 + ([SPI] / 3) * d6 per upcast). The average damage stays about the same.
 
 ### Dice and critical successes stay meaningful (Decided)
 - Dice should make up a significant part of the damage at every level, so that rolling them stays exciting.
@@ -41,7 +42,7 @@ Status: **Decided** (current goal), **Proposed** (not agreed yet), **Open** (que
 - Rejected: `([STR]/2) * die`. Every [STR] below 4 dealt the same single die, damage jumped at certain values, and it needed more dice.
 
 ### Crossbow (Decided)
-- Its damage doesn't depend on [STR]: `[MARTIAL DICE] * d10 + [DOS] * 4`. Perks can improve the fixed value later.
+- Its damage doesn't depend on [STR]: `[MARTIAL DICE] * d10 + 4`, and + 4 per DoS. Perks can improve the fixed value later.
 - Per [AP] (1 to shoot, 2 to reload) it is better than basic longbow attacks below 3 [STR] and equal at 3. From 4 [STR] the longbow should be ahead by at least 1 damage per 3 [AP].
 
 ### Weapon identity (Decided)
@@ -63,16 +64,18 @@ Reason: armour only has to stop what is left of a glancing blow.
 - Melee accuracy depends on [AGI] and damage on [STR]. Investing in both should be rewarded with more damage, since those points are missing elsewhere.
 
 ### Effect of an extra degree (Decided)
-- A success is 1 DoS (Degree of Success), every full 10 points above the [DT] grant 1 more.
-- Each DoS after the first: + [STR] damage for martial abilities, + [SPI] damage for spells.
-- A flat bonus needs no extra roll, which keeps abilities with several targets quick.
+- On a success, every full 10 points above the [DT] grant 1 DoS (Degree of Success). A normal success has 0, so "per DoS" always means the bonus.
+- Each DoS: + [STR] damage for martial abilities, + [SPI] damage for spells.
+- A flat bonus needs no extra roll, which keeps abilities with several targets quick. It is not doubled by critical successes.
+- Abilities list the bonus as a separate outcome ("Per DoS"), not inside the damage formula. Abilities without a bonus don't mention it.
 
 ### No limit on degrees (Decided)
 - The number of DoS is not capped. If an effect like [CRIPPLED II] (sets [DODGE] to 0) makes them too strong, that effect has to change, not the mechanic.
 
 ### Critical successes (Decided)
 - All damage dice are rolled twice, and a condition lasts 1 [ROUND] longer if the test that applies it is a critical success.
-- A critical success grants no extra DoS. A natural 20 often reaches a second one anyway.
+- Critical effects are optional: an ability without one treats a critical success as a normal success. Damage abilities with a test should normally have one, including area spells.
+- A critical success grants no extra DoS. A natural 20 often reaches one anyway.
 
 ## Conditions
 

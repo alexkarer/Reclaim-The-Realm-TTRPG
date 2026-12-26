@@ -24,7 +24,21 @@
                 "durationUnit": "NONE",
                 "customDuration": null,
                 "outcomesAlways": [],
-                "outcomesOnCritSuccess": [],
+                "outcomesOnCritSuccess": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "2d8 + ([SPI] / 3) * d8",
+                        "damageType": "Fire",
+                        "critDamage": true,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
                 "outcomesOnSuccess": [
                     {
                         "outcomeType": "DAMAGE",
@@ -34,6 +48,21 @@
                         "halfDamage": false,
                         "healThp": false,
                         "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[SPI]",
+                        "damageType": "Fire",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
                         "duration": 0,
                         "durationUnit": "NONE",
                         "customDuration": null,
@@ -60,7 +89,7 @@
         ],
         "upcast": {
             "mana": 2,
-            "effect": "Increase Area by 1 [FIELD] and Damage by ([SPI] / 3) * d8."
+            "effect": "Increase Area by 1 [FIELD] and Damage by 2 + ([SPI] / 3) * d6."
         },
         "flavorText": [
             { "regularText": "Like a Fire Dragon you breath fire upon your foes", "headerLine": null, "bulletPoints": null}
@@ -144,7 +173,21 @@
                 "durationUnit": "NONE",
                 "customDuration": null,
                 "outcomesAlways": [],
-                "outcomesOnCritSuccess": [],
+                "outcomesOnCritSuccess": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "20 + [SPI] * d6",
+                        "damageType": "Fire",
+                        "critDamage": true,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
                 "outcomesOnSuccess": [
                     {
                         "outcomeType": "DAMAGE",
@@ -154,6 +197,21 @@
                         "halfDamage": false,
                         "healThp": false,
                         "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[SPI]",
+                        "damageType": "Fire",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
                         "duration": 0,
                         "durationUnit": "NONE",
                         "customDuration": null,
@@ -270,7 +328,7 @@
                 "outcomesOnCritSuccess": [
                     {
                         "outcomeType": "DAMAGE",
-                        "expression": "10 + ([SPI] / 3) * d12 poison damage",
+                        "expression": "10 + ([SPI] / 3) * d12",
                         "damageType": "Poison",
                         "critDamage": true,
                         "halfDamage": false,
@@ -289,7 +347,7 @@
                         "halfDamage": false,
                         "healThp": false,
                         "statusEffect": "VULNURABLE I",
-                        "duration": 2,
+                        "duration": 3,
                         "durationUnit": "ROUND",
                         "customDuration": null,
                         "freeText": [ ]
@@ -298,7 +356,7 @@
                 "outcomesOnSuccess": [
                     {
                         "outcomeType": "DAMAGE",
-                        "expression": "10 + ([SPI] / 3) * d12 poison damage",
+                        "expression": "10 + ([SPI] / 3) * d12",
                         "damageType": "Poison",
                         "critDamage": false,
                         "halfDamage": false,
@@ -323,10 +381,25 @@
                         "freeText": [ ]
                     }
                 ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[SPI]",
+                        "damageType": "Poison",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
                 "outcomesOnFail": [
                     {
                         "outcomeType": "DAMAGE",
-                        "expression": "10 + ([SPI] / 3) * d12 poison damage",
+                        "expression": "10 + ([SPI] / 3) * d12",
                         "damageType": "Poison",
                         "critDamage": false,
                         "halfDamage": true,
@@ -359,7 +432,7 @@
         ],
         "upcast": {
             "mana": 3,
-            "effect": "Increase damage by 10 + ([SPI] / 3) * d12 and instead of [VULNURABLE I] afflict [VULNURABLE II] and instead of [VULNURABLE II] afflict [VULNURABLE III]."
+            "effect": "Increase damage by 10 + 2 * ([SPI] / 3) * d6 and instead of [VULNURABLE I] afflict [VULNURABLE II] and instead of [VULNURABLE II] afflict [VULNURABLE III]."
         },
         "flavorText": [
             { "regularText": "", "headerLine": null, "bulletPoints": null}
@@ -420,6 +493,21 @@
                         "freeText": [ ]
                     }
                 ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[SPI]",
+                        "damageType": "Physical",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
                 "outcomesOnFail": [
                     {
                         "outcomeType": "DAMAGE",
@@ -456,7 +544,7 @@
         ],
         "upcast": {
             "mana": 2,
-            "effect": "Increase Area by 1 [FIELD] and Damage by 5 + ([SPI] / 5) * d12."
+            "effect": "Increase Area by 1 [FIELD] and Damage by 5 + 2 * ([SPI] / 5) * d6."
         },
         "flavorText": [
             { "regularText": "", "headerLine": null, "bulletPoints": null}
@@ -526,7 +614,21 @@
                 "durationUnit": "NONE",
                 "customDuration": null,
                 "outcomesAlways": [],
-                "outcomesOnCritSuccess": [],
+                "outcomesOnCritSuccess": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "2d8 + ([SPI] / 3) * d8",
+                        "damageType": "Corrosive",
+                        "critDamage": true,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
                 "outcomesOnSuccess": [
                     {
                         "outcomeType": "DAMAGE",
@@ -536,6 +638,21 @@
                         "halfDamage": false,
                         "healThp": false,
                         "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[SPI]",
+                        "damageType": "Corrosive",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
                         "duration": 0,
                         "durationUnit": "NONE",
                         "customDuration": null,
@@ -562,7 +679,7 @@
         ],
         "upcast": {
             "mana": 3,
-            "effect": "Create an additional Stream (Each target is still only hit once by this spell) increase and Damage by ([SPI] / 3) * d8."
+            "effect": "Create an additional Stream (Each target is still only hit once by this spell) and increase Damage by 2 + ([SPI] / 3) * d6."
         },
         "flavorText": [
             { "regularText": "", "headerLine": null, "bulletPoints": null}
@@ -876,7 +993,49 @@
                 "durationUnit": "NONE",
                 "customDuration": null,
                 "outcomesAlways": [],
-                "outcomesOnCritSuccess": [],
+                "outcomesOnCritSuccess": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "10 + ([SPI]/2) * d6",
+                        "damageType": "Physical",
+                        "critDamage": true,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    },
+                    {
+                        "outcomeType": "FREETEXT",
+                        "expression": "",
+                        "damageType": "",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ 
+                            { "regularText": "Target is pushed to the center of the Target Area as close as possible.", "headerLine": null, "bulletPoints": null}
+                        ]
+                    },
+                    {
+                        "outcomeType": "STATUS_EFFECT",
+                        "expression": "",
+                        "damageType": "",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "PRONE",
+                        "duration": 0,
+                        "durationUnit": "INDEFINATE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
                 "outcomesOnSuccess": [
                     {
                         "outcomeType": "DAMAGE",
@@ -916,6 +1075,21 @@
                         "statusEffect": "PRONE",
                         "duration": 0,
                         "durationUnit": "INDEFINATE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[SPI]",
+                        "damageType": "Physical",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
+                        "duration": 0,
+                        "durationUnit": "NONE",
                         "customDuration": null,
                         "freeText": [ ]
                     }
@@ -1028,7 +1202,34 @@
                 "durationUnit": "NONE",
                 "customDuration": null,
                 "outcomesAlways": [],
-                "outcomesOnCritSuccess": [],
+                "outcomesOnCritSuccess": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "15 + [SPI]/2 * d6",
+                        "damageType": "Frost",
+                        "critDamage": true,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    },
+                    {
+                        "outcomeType": "STATUS_EFFECT",
+                        "expression": "",
+                        "damageType": "",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "CRIPPLED I",
+                        "duration": 3,
+                        "durationUnit": "ROUND",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
                 "outcomesOnSuccess": [
                     {
                         "outcomeType": "DAMAGE",
@@ -1057,11 +1258,26 @@
                         "freeText": [ ]
                     }
                 ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[SPI]",
+                        "damageType": "Frost",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
                 "outcomesOnFail": [
                     {
                         "outcomeType": "DAMAGE",
                         "expression": "15 + [SPI]/2 * d6",
-                        "damageType": "Poison",
+                        "damageType": "Frost",
                         "critDamage": false,
                         "halfDamage": true,
                         "healThp": false,
@@ -1143,7 +1359,21 @@
                 "durationUnit": "NONE",
                 "customDuration": null,
                 "outcomesAlways": [],
-                "outcomesOnCritSuccess": [],
+                "outcomesOnCritSuccess": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "40 + [SPI] * d6 Fire and 20 + ([SPI] / 2) * d6",
+                        "damageType": "Physical",
+                        "critDamage": true,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
                 "outcomesOnSuccess": [
                     {
                         "outcomeType": "DAMAGE",
@@ -1153,6 +1383,21 @@
                         "halfDamage": false,
                         "healThp": false,
                         "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[SPI]",
+                        "damageType": "Physical",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
                         "duration": 0,
                         "durationUnit": "NONE",
                         "customDuration": null,

@@ -24,7 +24,21 @@
                 "durationUnit": "NONE",
                 "customDuration": null,
                 "outcomesAlways": [],
-                "outcomesOnCritSuccess": [],
+                "outcomesOnCritSuccess": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "2d8 + ([SPI] / 3) * d8",
+                        "damageType": "Unholy",
+                        "critDamage": true,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
                 "outcomesOnSuccess": [
                     {
                         "outcomeType": "DAMAGE",
@@ -34,6 +48,21 @@
                         "halfDamage": false,
                         "healThp": false,
                         "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[SPI]",
+                        "damageType": "Unholy",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
                         "duration": 0,
                         "durationUnit": "NONE",
                         "customDuration": null,
@@ -60,7 +89,7 @@
         ],
         "upcast": {
             "mana": 2,
-            "effect": "Increase Area by 1 [FIELD] and Damage by ([SPI] / 3) * d8."
+            "effect": "Increase Area by 1 [FIELD] and Damage by 2 + ([SPI] / 3) * d6."
         },
         "flavorText": [
             { "regularText": "", "headerLine": null, "bulletPoints": null}

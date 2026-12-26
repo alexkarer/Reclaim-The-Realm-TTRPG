@@ -46,6 +46,19 @@
             }
         }
 
+        @if ((action()?.outcomesPerDos?.length ?? 0) > 1) {
+            <span class="fw-bold">Per <app-dynamic-content [content]="'[DOS]' | textProcessor"></app-dynamic-content>:</span>
+            <ul>
+                @for (outcome of action()?.outcomesPerDos; track $index) {
+                    <li><app-ability-outcome [outcome]="outcome" [isBonus]="true"></app-ability-outcome></li>
+                }
+            </ul>
+        } @else {
+            @for (outcome of action()?.outcomesPerDos; track $index) {
+                <p class="description my-0"><span class="fw-bold">Per <app-dynamic-content [content]="'[DOS]' | textProcessor"></app-dynamic-content>: </span><app-ability-outcome [outcome]="outcome" [isBonus]="true"></app-ability-outcome></p>
+            }
+        }
+
         @if ((action()?.outcomesOnFail?.length ?? 0) > 1) {
             <span class="fw-bold">On Fail:</span>
             <ul>

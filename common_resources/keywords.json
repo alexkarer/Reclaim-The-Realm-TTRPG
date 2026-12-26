@@ -14,7 +14,7 @@
     {
         "name": "DOS",
         "displayName": "DoS",
-        "description": "Degrees of Success measure how well a D20 TEST succeeded. A success is 1 DoS and every full 10 points above the DT grant 1 additional DoS.",
+        "description": "Degrees of Success measure how well a D20 TEST succeeded. On a success, every full 10 points above the DT grant 1 DoS.",
         "link": ""
     },
     {

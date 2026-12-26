@@ -226,7 +226,7 @@
         ],
         "upcast": {
             "mana": 2,
-            "effect": "You can make the image move up to [SPI] [FIELDS] at the start of a [ROUND]. If upcast a second time you can add sound and smell to the illusion."
+            "effect": "You can make the image move up to [SPI] [FIELD] at the start of a [ROUND]. If upcast a second time you can add sound and smell to the illusion."
         },
         "flavorText": [
             { "regularText": "", "headerLine": null, "bulletPoints": null}
@@ -374,7 +374,7 @@
                         "duration": 0,
                         "durationUnit": "NONE",
                         "customDuration": null,
-                        "freeText": [ { "regularText": "You teleport [SPI] [FIELDS] in a random direction (roll d8). If the space where you would land is occupied or within a wall you land in the closest free space instead", "headerLine": null, "bulletPoints": null} ]
+                        "freeText": [ { "regularText": "You teleport [SPI] [FIELD] in a random direction (roll d8). If the space where you would land is occupied or within a wall you land in the closest free space instead", "headerLine": null, "bulletPoints": null} ]
                     }
                 ],
                 "outcomesOnCritSuccess": [],

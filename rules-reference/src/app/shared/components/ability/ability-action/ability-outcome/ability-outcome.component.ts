@@ -14,6 +14,7 @@ import { formatDurationUnit } from '../../../../utils/ability-utils';
 })
 export class AbilityOutcomeComponent {
   outcome = input<AbilityActionOutcome>();
+  isBonus = input<boolean>(false);
 
   AbilityActionOutcomeType = AbilityActionOutcomeType;
 
@@ -26,7 +27,7 @@ export class AbilityOutcomeComponent {
   }
 
   get damageText(): string {
-    return `Deal ${this.outcome()?.expression} ${this.outcome()?.damageType} Damage${this.outcome()?.halfDamage ? ' [HALF]' : ''}${this.outcome()?.critDamage ? ' [CRIT]' : ''}`;
+    return `${this.isBonus() ? '+' : 'Deal '}${this.outcome()?.expression} ${this.outcome()?.damageType} Damage${this.outcome()?.halfDamage ? ' [HALF]' : ''}${this.outcome()?.critDamage ? ' [CRIT]' : ''}`;
   }
 
   get healText(): string {

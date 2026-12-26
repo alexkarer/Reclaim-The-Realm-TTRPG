@@ -138,7 +138,7 @@
                     },
                     {
                         "outcomeType": "DAMAGE",
-                        "expression": "[MARTIAL DICE] * d4 + [DOS] * [STR]",
+                        "expression": "[MARTIAL DICE] * d4 + [STR]",
                         "damageType": "physical",
                         "critDamage": true,
                         "halfDamage": false,
@@ -181,7 +181,7 @@
                     },
                     {
                         "outcomeType": "DAMAGE",
-                        "expression": "[MARTIAL DICE] * d4 + [DOS] * [STR]",
+                        "expression": "[MARTIAL DICE] * d4 + [STR]",
                         "damageType": "physical",
                         "critDamage": false,
                         "halfDamage": false,
@@ -204,6 +204,21 @@
                         "durationUnit": "INDEFINATE",
                         "customDuration": null,
                         "freeText": []
+                    }
+                ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[STR]",
+                        "damageType": "physical",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
                     }
                 ],
                 "outcomesOnFail": [],
@@ -382,7 +397,7 @@
                 "outcomesOnCritSuccess": [
                     {
                         "outcomeType": "DAMAGE",
-                        "expression": "([MARTIAL DICE] + 5) * d6 + ([DOS] + 2) * [STR]",
+                        "expression": "([MARTIAL DICE] + 5) * d6 + 3 * [STR]",
                         "damageType": "physical",
                         "critDamage": true,
                         "halfDamage": false,
@@ -397,12 +412,27 @@
                 "outcomesOnSuccess": [
                     {
                         "outcomeType": "DAMAGE",
-                        "expression": "([MARTIAL DICE] + 5) * d6 + ([DOS] + 2) * [STR]",
+                        "expression": "([MARTIAL DICE] + 5) * d6 + 3 * [STR]",
                         "damageType": "physical",
                         "critDamage": false,
                         "halfDamage": false,
                         "healThp": false,
                         "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[STR]",
+                        "damageType": "physical",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
                         "duration": 0,
                         "durationUnit": "NONE",
                         "customDuration": null,

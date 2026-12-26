@@ -197,7 +197,34 @@
                 "durationUnit": "NONE",
                 "customDuration": null,
                 "outcomesAlways": [],
-                "outcomesOnCritSuccess": [],
+                "outcomesOnCritSuccess": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "10 + ([SPI] / 3) * d8",
+                        "damageType": "Psychic",
+                        "critDamage": true,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "",
+                        "duration": 0,
+                        "durationUnit": "NONE",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    },
+                    {
+                        "outcomeType": "STATUS_EFFECT",
+                        "expression": "",
+                        "damageType": "",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "STUNNED I",
+                        "duration": 3,
+                        "durationUnit": "ROUND",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
                 "outcomesOnSuccess": [
                     {
                         "outcomeType": "DAMAGE",
@@ -221,6 +248,21 @@
                         "healThp": false,
                         "statusEffect": "STUNNED I",
                         "duration": 2,
+                        "durationUnit": "ROUND",
+                        "customDuration": null,
+                        "freeText": [ ]
+                    }
+                ],
+                "outcomesPerDos": [
+                    {
+                        "outcomeType": "DAMAGE",
+                        "expression": "[SPI]",
+                        "damageType": "Psychic",
+                        "critDamage": false,
+                        "halfDamage": false,
+                        "healThp": false,
+                        "statusEffect": "NONE",
+                        "duration": 0,
                         "durationUnit": "NONE",
                         "customDuration": null,
                         "freeText": [ ]
@@ -246,7 +288,7 @@
         ],
         "upcast": {
             "mana": 3,
-            "effect": "Increase damage by 10 + ([SPI] / 3) * d8 and instead of [STUNNED I] afflict [STUNNED II] and instead of [STUNNED II] afflict [STUNNED III]."
+            "effect": "Increase damage by 12 + ([SPI] / 3) * d6 and instead of [STUNNED I] afflict [STUNNED II] and instead of [STUNNED II] afflict [STUNNED III]."
         },
         "flavorText": [
             { "regularText": "", "headerLine": null, "bulletPoints": null}
