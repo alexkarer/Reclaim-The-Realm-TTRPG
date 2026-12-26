@@ -4,6 +4,7 @@
         "keywords_description": "During this document you will find Keywords which are bold and underlined, example: [D20 TEST]. These Keywords are here to clearly indicate that the text is refering to a game machenic or how precisly it can interact with other mechanics.",
         "d20_test_description": "The core mechanic for which uncertanties are resolved is the [D20 TEST]. A [D20 TEST] requires the acting individual (usually the player) to roll a d20 and add a bonus to the result which is stated by the relveant ability. This result is then compared to a Difficulty Threshold ([DT]). If the result meets or exceeds the [DT] the result is a success. Additionally if the d20 die rolled is a 20 the result is a critical success, if the die shows a 1, it is a critical failure. What impact these reults have is stated in the relevant ability/mechanic.",
         "d20_test_specializations_description": "There are various specific [D20 TEST] that have their own keywords to simplify the text. Some examples include [MARTIAL TEST], [SPELL TEST], [STABILITY TEST], [DODGE TEST], [TOUGHNESS TEST], [WILLPOWER TEST]. The specefic of which will be explained later on.",
+        "degree_of_success_description": "Some abilities have a stronger effect the better the result of a [D20 TEST] is. This is measured in Degrees of Success ([DOS]). A success grants 1 [DOS] and every full 10 points the result exceeds the [DT] grant 1 additional [DOS]. For example, against a [DT] of 15 a result of 15-24 is 1 [DOS], 25-34 is 2 [DOS] and 35-44 is 3 [DOS]. What impact additional [DOS] have is stated in the relevant ability/mechanic.",
         "difficulty_threshold_description": "The difficulty of any [D20 TEST] is measured by the Difficulty Threshld ([DT]). The [DT] should be exlusivly based upon the difficulty of the action the actor attempts. Below are examples on what the [DT] number translates to in difficulty. It should be kept in mind that different forms of a [D20 TEST] can achieve significantly higher bonuses.",
         "difficulty_threshold_5": "Trivial task for an avarage person",
         "difficulty_threshold_10": "Challenging task for an avarage person",
@@ -101,10 +102,7 @@
         "xp_description": "Experience Points. Experience is accumulated during play by adventuring, defeating Monsters, solving Quests, good role-play and other achievements the Game Master deems worthwile. A certain [XP] Total is required to get to a higher [LEVEL] , when getting to a higher level the current [XP] is not reset, instead you keep your total and have to achieve",
         "ap_description": "Action Points. Most Abilities requrire Action Points to be spent which is a measure to how of their time the Ability consumes during their [ROUND]. The more [AP] a character has available, the more they can do during their turn. A Character starts with 3 [AP] and gains more as they [LEVEL] up.",
         "mp_description": "Movement points. It is a measurement to determine how much someone can move during Combat, one Movement Point is equal to 1.5m (1 Square). The [MP] of a Character are equal to 6 + [AGI]/3 (rounded down).",
-        "martial_damage_description": "When attacking with weapons the damage you inflict on them depends on your [STR]. There are 3 types of damages and the one you have to use depends on the weapon used.",
-        "light_damage_description": "This damage is used when using an unarmored attack or any Weapon Attack with weapons that have the light property.",
-        "medium_damage_description": "This damage is used when making a Weapon Attack with a melee weapon equipped in one hand or when using ranged weapons that do not have fixed damage (e.g. Bows).",
-        "heavy_damage_description": "This damage is used when making a Weapon Attack with a melee weapon equipped in two hands.",
+        "martial_dice_description": "Your [MARTIAL DICE] determine how many dice you roll for the damage of your weapon abilities and some techniques. You have 1, which increases to 2 at [MARTIAL LEVEL] 5 and to 3 at [MARTIAL LEVEL] 10. An ability using them that hits always deals at least 1 damage before any reductions.",
         
         "hp_description": "Health Points. Represents how much damage you can take before going unconscious. [HP] is calculated using the following Formula:<br>Species [HP] Bonus + (Class [HP] + [CON]/2) * [LEVEL].",
         "dropping_to_0_hp_description": "When your Character drops to 0 [HP] they receive the [UNCONCIOUS] status effect. If the character is currently in combat, they also have the option to drop to Death's Door before going unconscious.",
@@ -228,6 +226,7 @@
         "level_up_description": "After you meet the required [XP] your [LEVEL] increases. When this happens you gain the following benefits:",
         "level_up_level_increase_and_dependent_values": "Your [LEVEL] increases which mseans all other values dependent on your [LEVEL] increase as well.",
         "level_up_table": "Based on the Table below your [AP] or Attribute Limit might increase as well.",
+        "level_up_martial_dice": "Your [MARTIAL DICE] increase if you reach [MARTIAL LEVEL] 5 or 10.",
         "level_up_gain_2_attribute_points": "You gain 2 Attribute Points you can increase your Attributes with.",
         "level_up_gain_2_perk_points": "You gain 2 Perk Points to select new Perks.",
         "after_level_12": "After you have reached [LEVEL] 12 for every 3000 [XP] past [LEVEL] 12, you gain an additional Attribute Point and Perk Point. However, your [LEVEL] does not increase."

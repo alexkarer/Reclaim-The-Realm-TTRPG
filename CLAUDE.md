@@ -103,4 +103,4 @@ This is the authoritative data source. Both the Angular SPAs and the Foundry VTT
 
 ## Current Version
 
-The project is in active v3 development. See `v3_changes.md` for the major redesign scope and `changelogs.md` for version history. Recent work has focused on spell mechanics and the Spells tab in the rules reference.
+The project is in active v3 development. See `v3_changes.md` for the major redesign scope and `changelogs.md` for version history. See `design_decisions.md` for the goals and reasoning behind the rules: read it before proposing or making balance changes, and update it when a decision changes. Only entries marked Decided are agreed. Recent work has focused on spell mechanics and the Spells tab in the rules reference.

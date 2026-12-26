@@ -34,50 +34,9 @@
         <p class="header-subscript">Keyword: MP</p>
         <app-dynamic-content [content]="'mp_description' | resolveTextKey | textProcessor"></app-dynamic-content>
 
-        <h4 class="mb-0 mt-3">Martial Damage</h4>
-        <p class="header-subscript">Keyword: MARTIAL DAMAGE</p>
-        <app-dynamic-content
-            [content]="'martial_damage_description' | resolveTextKey | textProcessor"></app-dynamic-content>
-        <ul>
-            <li>
-                <span class="fw-bold">Light damage: </span>
-                <app-dynamic-content
-                    [content]="'light_damage_description' | resolveTextKey | textProcessor"></app-dynamic-content>
-            </li>
-            <li>
-                <span class="fw-bold">Medium damage: </span>
-                <app-dynamic-content
-                    [content]="'medium_damage_description' | resolveTextKey | textProcessor"></app-dynamic-content>
-            </li>
-            <li>
-                <span class="fw-bold">Heavy damage: </span>
-                <app-dynamic-content
-                    [content]="'heavy_damage_description' | resolveTextKey | textProcessor"></app-dynamic-content>
-            </li>
-        </ul>
-        <div class="mt-3 mx-3 martial-damage-wrapper">
-            <table class="rules-table">
-                <thead>
-                    <tr>
-                        <th scope="col"><app-dynamic-content [content]="'[STR]' | textProcessor"></app-dynamic-content>
-                        </th>
-                        <th scope="col">Light Damage</th>
-                        <th scope="col">Medium Damage</th>
-                        <th scope="col">Heavy Damage</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    @for (martialDamage of martialDamageTable; track $index) {
-                    <tr>
-                        <td>{{ martialDamage.str }}</td>
-                        <td>{{ martialDamage.light }}</td>
-                        <td>{{ martialDamage.medium }}</td>
-                        <td>{{ martialDamage.heavy }}</td>
-                    </tr>
-                    }
-                </tbody>
-            </table>
-        </div>
+        <h4 class="mb-0 mt-3">Martial Dice</h4>
+        <p class="header-subscript">Keyword: MARTIAL DICE</p>
+        <app-dynamic-content [content]="'martial_dice_description' | resolveTextKey | textProcessor"></app-dynamic-content>
     </div>
 
     <hr>

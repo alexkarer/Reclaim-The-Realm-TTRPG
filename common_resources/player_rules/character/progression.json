@@ -2,6 +2,7 @@
     "levelUpBonuses": [
         "level_up_level_increase_and_dependent_values",
         "level_up_table",
+        "level_up_martial_dice",
         "level_up_gain_2_attribute_points",
         "level_up_gain_2_perk_points"
     ],

@@ -12,6 +12,12 @@
         "link": ""
     },
     {
+        "name": "DOS",
+        "displayName": "DoS",
+        "description": "Degrees of Success measure how well a D20 TEST succeeded. A success is 1 DoS and every full 10 points above the DT grant 1 additional DoS.",
+        "link": ""
+    },
+    {
         "name": "ADVANTAGE",
         "displayName": "ADVANTAGE",
         "description": "When you make a D20 TEST you roll the d20 twice and take the better result.",
@@ -234,9 +240,15 @@
         "link": ""
     },
     {
+        "name": "MARTIAL DICE",
+        "displayName": "MARTIAL DICE",
+        "description": "How many dice you roll for the damage of weapon abilities and some techniques: 1, increases to 2 at MARTIAL LEVEL 5 and to 3 at MARTIAL LEVEL 10.",
+        "link": ""
+    },
+    {
         "name": "MARTIAL DAMAGE",
         "displayName": "MARTIAL DAMAGE",
-        "description": "The damage you deal with weapon attacks, split into light, one-handed and two-handed damage.",
+        "description": "Outdated: was replaced by MARTIAL DICE. Abilities that still use it have not been reworked for v3 yet.",
         "link": ""
     },
     {

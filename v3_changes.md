@@ -215,6 +215,13 @@ Maneuver Ideas:
     - Upcasting: define in the upcasting in the incremental mana cost required (❌)
     - Ritual: Mechanic that allows multiple people to cast the spell. (❌)
 
+- Rework damage of spells that need more than 5 non d6 dice at once at low levels, see design_decisions.md (❌)
+    - Fire Breath: 6d8 when upcast once with 6 SPI (❌)
+    - Unholy Pyre: 6d8 when upcast once with 6 SPI (❌)
+    - Acid Stream: 6d8 when upcast once with 6 SPI (❌)
+    - Poison Touch: 6d12 when upcast twice with 6 SPI (❌)
+    - Possible solution: use d6 and more flat damage instead
+
 - Think if possible to introduce Spell Power, to compare the strength of spells. (❌)
     - Ideally just use MANA spent and have NPCs have an mana equivalent on their data sheet
 
