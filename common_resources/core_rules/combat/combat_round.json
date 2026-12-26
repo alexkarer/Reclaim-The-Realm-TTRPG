@@ -1,0 +1,19 @@
+{
+    "steps": [
+        {
+            "title": "Start of the Round",
+            "textkey": "combat_round_start",
+            "bulletPoints": [ "combat_round_start_regain", "combat_round_start_status_effects", "combat_round_start_concentration" ]
+        },
+        { "title": "Seize the Initiative", "textkey": "combat_round_seize_initiative", "bulletPoints": [] },
+        {
+            "title": "NPCs Act",
+            "textkey": "combat_round_npcs",
+            "bulletPoints": [ "combat_round_npcs_groups", "combat_round_npcs_level" ]
+        },
+        { "title": "Players Act", "textkey": "combat_round_players", "bulletPoints": [] }
+    ],
+    "durationRules": [ "effect_duration_save", "effect_duration_tick", "effect_duration_zero" ],
+    "actingTogetherRules": [ "acting_together_order", "acting_together_alternate", "acting_together_resolve" ],
+    "surprisePenalties": [ "surprise_no_reaction", "surprise_no_seize", "surprise_less_ap" ]
+}

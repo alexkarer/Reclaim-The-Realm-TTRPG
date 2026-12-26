@@ -108,6 +108,11 @@ export class AbilityActionComponent {
       }
     }
 
+  get concentrationText(): string {
+    const concentration = this.action()?.concentration ?? null;
+    return concentration !== null ? ` ([CONCENTRATION] ${concentration})` : '';
+  }
+
   private areMultipleTargets(): boolean {
     return (this.action()?.targets ?? 0) > 1
   }

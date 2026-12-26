@@ -61,6 +61,12 @@
         { "title": "Somatic", "textKey": "component_somatic" },
         { "title": "Material", "textKey": "component_material" }
     ],
+    "concentrationRules": [
+        "concentration_maintain",
+        "concentration_multiple",
+        "concentration_damage",
+        "concentration_end"
+    ],
     "spellFailureTable": [
         { "roll": "2-4", "title": "Mental Feedback", "effect": "spell_failure_2_4" },
         { "roll": "5-7", "title": "Drain Energy", "effect": "spell_failure_5_7" },

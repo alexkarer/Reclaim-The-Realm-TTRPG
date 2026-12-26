@@ -2,7 +2,7 @@
     {
         "name": "Telekinetic move",
         "cost": { "ap": 1, "mp": 0, "mana": 1, "stamina": 0, "life": 0, "other": "" },
-        "tags": [ "Spell(Psychic, Telekinesis)", "[CONCENTRATION] 1" ],
+        "tags": [ "Spell(Psychic, Telekinesis)", "[CONCENTRATION]" ],
         "meta": { "iconPath": "icons/magic/unholy/strike-hand-glow-pink.webp", "colour": "BROWN" },
         "requirements": { "requiredLevels": [ ], "requiredAttributes": [ ], "requiredPerks": [ ], "otherRequirements": [ ] },
         "castingDifficulty": 6,
@@ -23,6 +23,7 @@
                 "duration": 0,
                 "durationUnit": "CUSTOM",
                 "customDuration": "[SPI] [ROUNDS]",
+                "concentration": 1,
                 "outcomesAlways": [],
                 "outcomesOnCritSuccess": [],
                 "outcomesOnSuccess": [
@@ -95,7 +96,7 @@
     {
         "name": "Telekinetic crush",
         "cost": { "ap": 2, "mp": 0, "mana": 1, "stamina": 0, "life": 0, "other": "" },
-        "tags": [ "Spell(Psychic, Telekinesis)", "[CONCENTRATION] 1" ],
+        "tags": [ "Spell(Psychic, Telekinesis)", "[CONCENTRATION]" ],
         "meta": { "iconPath": "icons/magic/control/debuff-energy-hold-yellow.webp", "colour": "BROWN" },
         "requirements": { "requiredLevels": [ ], "requiredAttributes": [ ], "requiredPerks": [ ], "otherRequirements": [ ] },
         "castingDifficulty": 6,
@@ -116,6 +117,7 @@
                 "duration": 0,
                 "durationUnit": "CUSTOM",
                 "customDuration": "([SPI] / 2) [ROUNDS]",
+                "concentration": 1,
                 "outcomesAlways": [],
                 "outcomesOnCritSuccess": [],
                 "outcomesOnSuccess": [

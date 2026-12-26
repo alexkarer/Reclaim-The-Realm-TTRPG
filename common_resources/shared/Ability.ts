@@ -41,6 +41,7 @@ export type AbilityAction = {
     duration: number,
     durationUnit: DurationUnit,
     customDuration: string | null,
+    concentration: number | null,
     outcomesAlways: AbilityActionOutcome[];
     outcomesOnCritSuccess: AbilityActionOutcome[],
     outcomesOnSuccess: AbilityActionOutcome[],
@@ -121,10 +122,10 @@ export function mapAction(jsonAction: any): AbilityAction {
         duration: jsonAction.duration,
         durationUnit: parseDurationUnit(jsonAction.durationUnit),
         customDuration: jsonAction.customDuration,
+        concentration: jsonAction.concentration ?? null,
         outcomesAlways: [...jsonAction.outcomesAlways].map(jsonOutcome => mapOutcome(jsonOutcome)),
         outcomesOnCritSuccess: [...jsonAction.outcomesOnCritSuccess].map(jsonOutcome => mapOutcome(jsonOutcome)),
         outcomesOnSuccess: [...jsonAction.outcomesOnSuccess].map(jsonOutcome => mapOutcome(jsonOutcome)),
-        // optional, only defined for actions which benefit from Degrees of Success
         outcomesPerDos: [...(jsonAction.outcomesPerDos ?? [])].map(jsonOutcome => mapOutcome(jsonOutcome)),
         outcomesOnFail: [...jsonAction.outcomesOnFail].map(jsonOutcome => mapOutcome(jsonOutcome)),
         outcomesOnCritFail: [...jsonAction.outcomesOnCritFail].map(jsonOutcome => mapOutcome(jsonOutcome))

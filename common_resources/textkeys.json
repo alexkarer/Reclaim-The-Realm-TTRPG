@@ -3,7 +3,7 @@
         "system_description": "This is My Table-Top RPG called Reclaim the Realm (RtR) it is a d20 ruleset that focues primarily on Combat and Exploration. It is set in a Fantasy world that has a technological and culural development that can be compared to the renaissance era.<br>In this system each player controls a character that can perform various abilities depending on the chosen class and selected abilities. This character gets stronger as they adventure at which point they unlock more abilities, improve existing ones and get more powerful in general. The system's rules are mainly designed to support combat and exploration.",
         "keywords_description": "During this document you will find Keywords which are bold and underlined, example: [D20 TEST]. These Keywords are here to clearly indicate that the text is refering to a game machenic or how precisly it can interact with other mechanics.",
         "d20_test_description": "The core mechanic for which uncertanties are resolved is the [D20 TEST]. A [D20 TEST] requires the acting individual (usually the player) to roll a d20 and add a bonus to the result which is stated by the relveant ability. This result is then compared to a Difficulty Threshold ([DT]). If the result meets or exceeds the [DT] the result is a success. Additionally if the d20 die rolled is a 20 the result is a critical success, if the die shows a 1, it is a critical failure. What impact these reults have is stated in the relevant ability/mechanic.",
-        "d20_test_specializations_description": "There are various specific [D20 TEST] that have their own keywords to simplify the text. Some examples include [MARTIAL TEST], [SPELL TEST], [STABILITY TEST], [DODGE TEST], [TOUGHNESS TEST], [WILLPOWER TEST]. The specefic of which will be explained later on.",
+        "d20_test_specializations_description": "There are two specialized versions of the [D20 TEST] that have their own keywords: the [MARTIAL TEST], to which you also add your [MARTIAL LEVEL], and the [SPELL TEST], to which you also add your [SPELL LEVEL].<br>The keyword in front of a test states what you add to it. For example, for a [STR] [MARTIAL TEST] you add your [STR] and [MARTIAL LEVEL], and for a [TOUGHNESS] [D20 TEST] you add your Toughness Bonus.",
         "degree_of_success_description": "Some abilities have a stronger effect the better the result of a [D20 TEST] is. This is measured in Degrees of Success ([DOS]). On a success, every full 10 points the result exceeds the [DT] grant 1 [DOS]. For example, against a [DT] of 15 a result of 15-24 is a success without any [DOS], 25-34 grants 1 [DOS] and 35-44 grants 2 [DOS]. If an ability benefits from it, the bonus is listed as \"Per [DOS]\" and is added for each [DOS]. It also applies to a critical success but never to a failure.",
         "difficulty_threshold_description": "The difficulty of any [D20 TEST] is measured by the Difficulty Threshld ([DT]). The [DT] should be exlusivly based upon the difficulty of the action the actor attempts. Below are examples on what the [DT] number translates to in difficulty. It should be kept in mind that different forms of a [D20 TEST] can achieve significantly higher bonuses.",
         "difficulty_threshold_5": "Trivial task for an avarage person",
@@ -112,7 +112,7 @@
         "mana_description": "Your [MANA] represents an energy reserve you expend when drawing power from the elemental planes and the aether to cast spells. Your maximum [MANA] calculated the following way:<br>3 ∗ [SPELL LEVEL].<br>It can be replenished by using stamina during a short rest and are also regained after a long rest.",
         
         "defenses_description": "This section explores your characters defenses against all sorts of harm that the character will likely face during their adventures.",
-        "save_bonus_description": "The Bonus is used when the defender themselves has to make a defensive test called a [SAVE] for their defensive characteristic. Such a [SAVE] is a [D20 TEST] using the Bonus of the defensive value.",
+        "save_bonus_description": "The Bonus is used when the defender themselves has to make a [D20 TEST] for one of their defensive characteristics. For example, a [TOUGHNESS] [D20 TEST] is a [D20 TEST] to which you add your Toughness Bonus.",
         "stability_description": "A representation of the character's resistance agaisnt being forcefully moved or crushed against their will.<br>Stability Bonus: [STR] + [LEVEL] ∗ Stability Proficiency (rounded down).",
         "dodge_description": "A representation of how good the character is at evading danger.<br>Dodge Bonus: [AGI] + [LEVEL] ∗ Dodge Proficiency (rounded down).",
         "toughness_description": "A representation of the character's bodily health and ability to resist internal injuries, poisons and concussions.<br>Toughness Bonus: [CON] + [LEVEL] ∗ Toughness Proficiency (rounded down).",
@@ -275,13 +275,13 @@
         "recover_unconscious_time": "After 1d12 − [CON] Hours (minimum 30 minutes) you regain 1 [HP]",
 
         "deaths_door": "[DEATHS DOOR] is a mechanic that allows you to keep on fighting even when you are reduced to 0 [HP] however at great risks to yourself. You can only enter [DEATHS DOOR] when you are reduced to 0 [HP]. You can only end [DEATHS DOOR] voluntary at the start of a [ROUND]. While you are at [DEATHS DOOR] the following rules apply:",
-        "deaths_door_penalty_exhaustion": "At the end of a [ROUND] you gain 1 point of [EXHAUSTION]",
+        "deaths_door_penalty_exhaustion": "At the start of each [ROUND] you gain 1 point of [EXHAUSTION]. This happens before you can choose to end [DEATHS DOOR].",
         "deaths_door_penalty_damage_first_instance": "The first time each [ROUND] you recieve damage during [DEATHS DOOR] you gain 1 point of [EXHAUSTION].",
         "deaths_door_penalty_damage": "You also risk suffering an Injury each time you take damage (see below).",
 
         "injuries": "During your adventures you can accumulate injuries which unlike regular damage are more long-term afflication and can usually only be removed via extended a long rest or powerful magic. Injuries can happen the following ways:",
-        "injury_when_dropping_0hp": "When you are reduced to 0 [HP]. Make a [TOUGHNESS] [SAVE] with a [DT] equal to 5 + excess damage your recieved beyond 0 [HP]. On a failure you recieve an Injury.",
-        "injury_deaths_door": "Each time you recieve damage while at [DEATHS DOOR] make a [TOUGHNESS] [SAVE] with a [DT] equal to 5 + damage recieved. On a failure your recieve an Injury",
+        "injury_when_dropping_0hp": "When you are reduced to 0 [HP]. Make a [TOUGHNESS] [D20 TEST] with a [DT] equal to 5 + excess damage your recieved beyond 0 [HP]. On a failure you recieve an Injury.",
+        "injury_deaths_door": "Each time you recieve damage while at [DEATHS DOOR] make a [TOUGHNESS] [D20 TEST] with a [DT] equal to 5 + damage recieved. On a failure your recieve an Injury",
         "other_injury_triggers": "The dangers in the Wilds, certain abilities of advesaries or GM calls might cause injuries to trigger.",
         "reciving_injuries": "When recieving an injury roll a d100 + [DT] made to resist the injury + 10 for each additional Injury you currently have. Compare the Result with a Table Entry of the corresponding Damage Type that triggered the Injury.",
 
@@ -334,7 +334,11 @@
         "component_material": "Material components are physical objects that need to be either held or somewhere present for the spell to be cast. Certain spell consume their physical components, which will be marked in brackets. Other spells require objects which have a certain value which will be stated in [GC].",
 
         "upcasting_spells": "Similar to how manuevers can be pushed, Spells can be cast as more powerful versions of the normal version. When done so the spells [MANA] Cost and [SPELL DIFFICULTY] increase as described and the spell’s effect changes as stated in the spell itself. However this increase makes the spell more costly, difficult and dangerous when a magical mishap occurs.",
-        "concentration_spells": "",
+        "concentration_spells": "Some spells have to be actively maintained after they are cast. They have the [CONCENTRATION] Tag and list [CONCENTRATION] X next to their duration, where X is the amount of [AP] needed to maintain them. The following rules apply:",
+        "concentration_maintain": "At the start of each [ROUND] after the one in which you cast the spell, you have to spend X [AP] to maintain it. If you don't, the spell ends immediately.",
+        "concentration_multiple": "You can concentrate on multiple spells at once, but you have to spend the [AP] for each of them separately.",
+        "concentration_damage": "Each time you receive damage you have to make a [CON] [SPELL TEST] with a [DT] of 5 + half of the damage received (rounded down). On a failure, all spells you are currently concentrating on end at the same time. If the damage was reduced to 0, no test is required.",
+        "concentration_end": "All spells you are concentrating on also end if you become [UNCONCIOUS]. You can choose to end any of them during your turn, this does not cost any [AP].",
         "charge_spells": "",
         "ritual_spells": ""
     },
@@ -359,6 +363,32 @@
         "pyromancy_weak_effect": "You gain [BURNING I]. Every creature and object within 3 [FIELD] of you have to make a [DT] 15 [DODGE] [D20 TEST]. On Failure: They gain [BURNING I].",
         "pyromancy_medium_effect": "You gain [BURNING II]. Every creature and object within 5 [FIELD] of you have to make a [DT] 20 [DODGE] [D20 TEST]. On Failure: They gain [BURNING II]. On success: They gain [BURNING I]",
         "pyromancy_strong_effect": "You gain [BURNING III]. Every creature and object within 7 [FIELD] of you have to make a [DT] 25 [DODGE] [D20 TEST]. On Failure: They gain [BURNING III]. On success: They gain [BURNING II]"
+    },
+    "combat_round": {
+        "combat_round_description": "Combat is divided into rounds. In each [ROUND] everyone involved in the combat can act once. There is no initiative roll, instead every [ROUND] follows the same steps. After the last step the next [ROUND] starts, until the combat is over.",
+        "combat_round_start": "The following things happen for everyone in this order:",
+        "combat_round_start_regain": "You regain all your [AP] and [MP]. Any that were left from the previous [ROUND] are lost.",
+        "combat_round_start_status_effects": "Status effects are applied and their duration is reduced (see below).",
+        "combat_round_start_concentration": "You pay the [AP] for each spell you want to keep concentrating on.",
+        "combat_round_seize_initiative": "Each player can decide to use the [ABILITY;Seize the Initiative] Ability. Those who do take their turn now, before the NPCs.",
+        "combat_round_npcs": "All NPCs take their turns in the following order:",
+        "combat_round_npcs_groups": "NPCs with the same stats act together as a group.",
+        "combat_round_npcs_level": "Groups with a lower [LEVEL] act first. If groups have the same [LEVEL], the GM decides.",
+        "combat_round_players": "All players who have not taken their turn yet take it now.",
+        "your_turn": "During your turn you can use your Abilities in any order, as long as you can pay their cost. You don't have to spend everything: remaining [AP] and [MP] can still be used for Abilities with the [REACTION] Tag until the next [ROUND] starts.",
+        "acting_together": "Players who act in the same step share their turn:",
+        "acting_together_order": "They freely choose the order in which they act.",
+        "acting_together_alternate": "They can alternate, for example one player moves, another one attacks and then the first one attacks as well.",
+        "acting_together_resolve": "Two Abilities can never be used at the same time. An Ability always has to resolve completely before the next one can be used, except for Abilities with the [REACTION] Tag.",
+        "effect_duration": "The duration of a status effect or other ongoing effect is counted in [ROUNDS]. At the start of each [ROUND] check the remaining duration of each effect:",
+        "effect_duration_save": "If it has [SAVE ENDS] or [SAVE LOWERS], the test is made first. On a success you avoid the effect, or only suffer its lower tier.",
+        "effect_duration_tick": "If it is 1 or more, the effect is applied (for example its damage) and the duration is reduced by 1.",
+        "effect_duration_zero": "If it is already 0, the effect ends without being applied again.",
+        "effect_duration_example": "An effect with a duration of 1 [ROUND] therefore lasts for the rest of the current [ROUND] and the whole next one. For example, if you receive [BURNING I] for 1 [ROUND], you take its damage at the start of the next [ROUND], and it ends at the start of the one after that.",
+        "surprise": "If someone did not expect the combat, the GM can declare them as surprised. During the first [ROUND] the following applies to them:",
+        "surprise_no_reaction": "They can't use Abilities with the [REACTION] Tag, except for [ABILITY;Evade].",
+        "surprise_no_seize": "They can't use the [ABILITY;Seize the Initiative] Ability.",
+        "surprise_less_ap": "Their [AP] are reduced by 1."
     },
     "barbarian_class": {
         "barbarian_description": "This description is not yet complete. Thankfully Barbarian Players can't read."

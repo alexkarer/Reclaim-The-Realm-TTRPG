@@ -98,7 +98,7 @@
     {
         "name": "Darkness",
         "cost": { "ap": 2, "mp": 0, "mana": 1, "stamina": 0, "life": 0, "other": "" },
-        "tags": [ "Spell(Dark, Unholy)", "[CONCENTRATION] 0" ],
+        "tags": [ "Spell(Dark, Unholy)", "[CONCENTRATION]" ],
         "meta": { "iconPath": "icons/creatures/magical/humanoid-silhouette-dashing-blue.webp", "colour": "BLACK" },
         "requirements": { "requiredLevels": [ ], "requiredAttributes": [ ], "requiredPerks": [ ], "otherRequirements": [ ] },
         "castingDifficulty": 6,
@@ -119,6 +119,7 @@
                 "duration": 0,
                 "durationUnit": "CUSTOM",
                 "customDuration": "[SPI] [ROUNDS]",
+                "concentration": 0,
                 "outcomesAlways": [
                     {
                         "outcomeType": "FREETEXT",

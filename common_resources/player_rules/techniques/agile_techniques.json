@@ -146,7 +146,7 @@
                             { "regularText": null, "headerLine": null, "bulletPoints": [
                                 "One hand is always occupied with holding on to the creature",
                                 "You have [ADVANTAGE] on any [D20 TEST] made with [TAG;Meele Attack] Abilities against the target.",
-                                "You can’t be targeted by the creature you are currently on, on it’s turn however it can attempt to shake you of by spending 1 [AP] and you have to succeed on a [STABILITY] [SAVE] vs. 10 + creature [LEVEL]. On a fail: you are thrown away creatures [STR] [FIELD]."
+                                "You can’t be targeted by the creature you are currently on, on it’s turn however it can attempt to shake you of by spending 1 [AP] and you have to succeed on a [STABILITY] [D20 TEST] vs. 10 + creature [LEVEL]. On a fail: you are thrown away creatures [STR] [FIELD]."
                             ]}
                         ]
                     }
@@ -248,7 +248,7 @@
                         "durationUnit": "NONE",
                         "customDuration": null,
                         "freeText": [
-                            { "regularText": "You can move 1 [FIELD] (1.5m), this movement can be made vertically along walls. If at the end of the [ROUND] you are not standing or holding on to anything, you are falling down.", "headerLine": null, "bulletPoints": null}
+                            { "regularText": "You can move 1 [FIELD] (1.5m), this movement can be made vertically along walls. If at the start of the next [ROUND] you are not standing or holding on to anything, you are falling down.", "headerLine": null, "bulletPoints": null}
                         ]
                     }
                  ],

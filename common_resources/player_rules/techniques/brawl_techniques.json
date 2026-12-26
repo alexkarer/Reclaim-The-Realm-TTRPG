@@ -427,7 +427,7 @@
                 "outcomesPerDos": [
                     {
                         "outcomeType": "DAMAGE",
-                        "expression": "[STR]",
+                        "expression": "3 * [STR]",
                         "damageType": "physical",
                         "critDamage": false,
                         "halfDamage": false,

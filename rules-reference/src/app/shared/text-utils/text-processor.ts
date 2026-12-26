@@ -52,7 +52,7 @@ export class TextProcessorPipe implements PipeTransform {
             lastKeywordIndex = text.indexOf(']', keywordIndex) + 1;
         }
     
-        if (lastKeywordIndex !== (text.length -1)) {
+        if (lastKeywordIndex < text.length) {
             let remainingText = text.substring(lastKeywordIndex, text.length);
             parts.push({type: 'text', text: remainingText});
         }

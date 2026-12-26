@@ -129,7 +129,7 @@
     {
         "name": "Shroud",
         "cost": { "ap": 2, "mp": 0, "mana": 1, "stamina": 0, "life": 0, "other": "" },
-        "tags": [ "Spell(Arcane, Illusion)", "[CONCENTRATION] 1" ],
+        "tags": [ "Spell(Arcane, Illusion)", "[CONCENTRATION]" ],
         "meta": { "iconPath": "icons/magic/perception/shadow-stealth-eyes-purple.webp", "colour": "TEAL" },
         "requirements": { "requiredLevels": [ ], "requiredAttributes": [ ], "requiredPerks": [ ], "otherRequirements": [ ] },
         "castingDifficulty": 6,
@@ -150,6 +150,7 @@
                 "duration": 0,
                 "durationUnit": "CUSTOM",
                 "customDuration": "[SPI] minutes",
+                "concentration": 1,
                 "outcomesAlways": [
                     {
                         "outcomeType": "STATUS_EFFECT",
@@ -182,7 +183,7 @@
     {
         "name": "Illusary Image",
         "cost": { "ap": 3, "mp": 0, "mana": 1, "stamina": 0, "life": 0, "other": "" },
-        "tags": [ "Spell(Arcane, Illusion)", "[CONCENTRATION] 1" ],
+        "tags": [ "Spell(Arcane, Illusion)", "[CONCENTRATION]" ],
         "meta": { "iconPath": "icons/magic/symbols/triangle-glow-purple.webp", "colour": "TEAL" },
         "requirements": { "requiredLevels": [ ], "requiredAttributes": [ ], "requiredPerks": [ ], "otherRequirements": [ ] },
         "castingDifficulty": 6,
@@ -203,6 +204,7 @@
                 "duration": 0,
                 "durationUnit": "CUSTOM",
                 "customDuration": "[SPI] minutes",
+                "concentration": 1,
                 "outcomesAlways": [
                     {
                         "outcomeType": "FREETEXT",

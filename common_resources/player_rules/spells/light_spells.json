@@ -607,7 +607,7 @@
     {
         "name": "Sanctuary",
         "cost": { "ap": 4, "mp": 0, "mana": 4, "stamina": 0, "life": 0, "other": "" },
-        "tags": [ "Spell(Light, Restoration)", "[CONCENTRATION] 1" ],
+        "tags": [ "Spell(Light, Restoration)", "[CONCENTRATION]" ],
         "meta": { "iconPath": "icons/magic/life/cross-area-circle-green-white.webp", "colour": "LIGHTGREEN" },
         "requirements": { "requiredLevels": [ ], "requiredAttributes": [ ], "requiredPerks": [ ], "otherRequirements": [ ] },
         "castingDifficulty": 6,
@@ -628,6 +628,7 @@
                 "duration": 0,
                 "durationUnit": "CUSTOM",
                 "customDuration": "[SPI] / 2 [ROUNDS]",
+                "concentration": 1,
                 "outcomesAlways": [
                     {
                         "outcomeType": "FREETEXT",

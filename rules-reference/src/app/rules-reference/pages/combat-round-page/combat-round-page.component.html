@@ -1,6 +1,59 @@
 <h1>Combat Round</h1>
 
 <div class="my-4">
+  <app-dynamic-content [content]="'combat_round_description' | resolveTextKey | textProcessor"></app-dynamic-content>
+
+  <ol class="mt-3">
+    @for (step of combatRound.steps; track $index) {
+      <li class="mb-2">
+        <span class="fw-bold">{{ step.title }}: </span>
+        <app-dynamic-content [content]="step.textkey | resolveTextKey | textProcessor"></app-dynamic-content>
+        @if (step.bulletPoints.length > 0) {
+          <ol type="a">
+            @for (bulletPoint of step.bulletPoints; track $index) {
+              <li>
+                <app-dynamic-content [content]="bulletPoint | resolveTextKey | textProcessor"></app-dynamic-content>
+              </li>
+            }
+          </ol>
+        }
+      </li>
+    }
+  </ol>
+
+  <h3 class="mt-3 mb-1">Your Turn</h3>
+  <app-dynamic-content [content]="'your_turn' | resolveTextKey | textProcessor"></app-dynamic-content>
+
+  <h4 class="mt-2 mb-0">Acting Together</h4>
+  <app-dynamic-content [content]="'acting_together' | resolveTextKey | textProcessor"></app-dynamic-content>
+  <ul>
+    @for (rule of combatRound.actingTogetherRules; track $index) {
+      <li>
+        <app-dynamic-content [content]="rule | resolveTextKey | textProcessor"></app-dynamic-content>
+      </li>
+    }
+  </ul>
+
+  <h3 class="mt-3 mb-1">Duration of Effects</h3>
+  <app-dynamic-content [content]="'effect_duration' | resolveTextKey | textProcessor"></app-dynamic-content>
+  <ul>
+    @for (rule of combatRound.durationRules; track $index) {
+      <li>
+        <app-dynamic-content [content]="rule | resolveTextKey | textProcessor"></app-dynamic-content>
+      </li>
+    }
+  </ul>
+  <app-dynamic-content [content]="'effect_duration_example' | resolveTextKey | textProcessor"></app-dynamic-content>
+
+  <h3 class="mt-3 mb-1">Surprise</h3>
+  <app-dynamic-content [content]="'surprise' | resolveTextKey | textProcessor"></app-dynamic-content>
+  <ul>
+    @for (rule of combatRound.surprisePenalties; track $index) {
+      <li>
+        <app-dynamic-content [content]="rule | resolveTextKey | textProcessor"></app-dynamic-content>
+      </li>
+    }
+  </ul>
 </div>
 
 <app-page-navigation [currentPageId]="pageId"></app-page-navigation>

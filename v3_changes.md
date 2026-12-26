@@ -1,409 +1,500 @@
-# TODOs for RtR Version 3.
+# RtR Version 3: Progress
 
-After the first ~10 Session of the RtR Playtest, big changes are incoming
+Tracks what is done and what is still missing for v3. The reasoning behind the rules is in `design_decisions.md`.
 
-## Things that work well
+- ✅ done
+- 🟡 started, but not finished
+- ❌ not started
+- ❔ undecided, first decide if we want it
 
-- Attributes are fine, also balance with skill points works good.
-- Making most abilities also do something on fail is quite good, 
-- Martial Damage rework seems OK
-- Spell casting system also seems ok, it is a bit cumbersome - but they can't cast that many spells so it's ok.
-- Fixed NPC rolls do make some stuff quite easy.
-- The Ability strucutre/formatting implemented in FoundryVTT, clearly spelling out the Check and the results, sepeartly is good
-- That everything is an ability should stay.
-- Introducing tags didn'T come up much but very much makes sense
-- I like how suprise works
-- NPC compactness works quite well
-- Deaths door is definitefly cool but there should be more tension with it
-- I am happy with only 4 defensive values
+When something is finished: tick it here, and update the overview if a whole page or step is done.
 
-## Things that don't work so well.
+## Roadmap
 
-- Still too complicated.
-- The system also Lacks also a bit of flavour.
-- Too many Perks
-- Still not happy with Hybrid Abilities
-- Weapon choices are very boring
-- A fate/Inspiration mechanic is missing very much.
-- Movement is quite complicated for Players, but hopefully thats just a learning thing
-- The spell disciplines felt quite akward especially since the manipulation feels a bit too much "like the rest"
-- The requirements are not clearly visible, a skill tree would be better
-- Did not get too test shields
-- Alignemnt does not matter as much as I would maybe like
-- Class techniques are kinda problematic for desinging as it is difficult to split between spells/martial maneuvers, and lots of redundant abilities.
+| Step | Topic | Status |
+|---|---|---|
+| 1 | [Concentration rules](#step-1-concentration-rules) | ✅ |
+| 2 | [Combat section](#step-2-combat-section) | 🟡 |
+| 3 | [Player classes](#step-3-player-classes) | ❌ |
+| 4 | [NPCs and npc-generator](#step-4-npcs-and-npc-generator) | ❌ |
+| 5 | [Adventure rules](#step-5-adventure-rules) | ❌ |
+| 6 | [Finish started content and Basic Rules](#step-6-finish-started-content-and-basic-rules) | 🟡 |
+| 7 | [Clean up old rules](#step-7-clean-up-old-rules) | ❌ |
+| 8 | [Foundry](#step-8-foundry) | ❌ |
 
-## Progress Tracker
+## Overview
 
-❌ -> when not yet done
-ℹ️ -> considered but not done
-✅ -> when done
+### Player Rules
 
-### Big Picture
+| Page | Status | What is missing | Step |
+|---|---|---|---|
+| Creating a Character | ✅ | | |
+| Species | 🟡 | Traits, more species | 6 |
+| Character Origin | 🟡 | Finishing touches | 6 |
+| Classes | 🟡 | General explanation is there, the classes themselves are missing | 3 |
+| Attributes and Skills | ✅ | Small leftovers | 6 |
+| Character Values | ✅ | | |
+| Perks and Abilities | ✅ | The perks themselves come with the classes | 3 |
+| Equipment | ✅ | Text for supplies. Crafting and magic items move to the Rules Reference | 6 |
+| Party Origin | ❌ | Everything | 6 |
+| Getting Stronger | ✅ | | |
+| Exhaustion and Resting | 🟡 | Extended Long Rest activities (only Work exists) | 6 |
+| Injuries and Death | 🟡 | Injury tables, resurrection | 6 |
+| Casting Spells | 🟡 | Charge and ritual spells are undecided | 1 |
+| Spell Failures | 🟡 | 2 table entries, effects for most disciplines | 6 |
 
-What is the Big Picture Theme
-    - It should be versus the encroaching Riftlands/Chaos/Cosmos
-        - Simplify The spells to reflect that Just Light/Darkness
-        - Add Spells that work specificly to "reclaim Areas" (Call it Saints Reclemation or smth
-    - Also determine how far the world is in danger.
+### Rules Reference
 
-### Character
+| Page | Status | What is missing | Step |
+|---|---|---|---|
+| Introduction | ✅ | | |
+| Core Gameplay | ✅ | | |
+| Adventuring | ❌ | Everything | 5 |
+| Travel | ❌ | Everything | 5 |
+| Riftlands Travel | ❌ | Everything | 5 |
+| Adventuring Hazards | ❌ | Everything | 5 |
+| Combat | ❌ | Everything | 2 |
+| Combat Round | ✅ | | |
+| Movement | 🟡 | Abilities are listed, explanation is missing | 2 |
+| Abilities | 🟡 | Standard Abilities are listed, explanations are missing | 2 |
+| Status Effects | ❌ | Everything | 2 |
+| Crafting and Magic Items (new page) | ❌ | Everything | 6 |
+| Appendix, Useful Tables | ❌ | Everything | 6 |
+| Chase Rules | ❌ | Everything | 5 |
 
-- Add fate mechanic, potential options: reroll, gain extra 2 AP during turn, reduce damage (✅)
-    - Potentially have a limit of fate that can be used per extended long rest (✅)
-    - Non Spellcasting Characters should have more fate as they are less relient on the cosmic plane. (❌)
-    - Warlock should not have any Fate at all but a substitude ability where they can essentially gate fate abilities/bonus by gaining corruption. (❌)
+### Other pages
 
-- Make Origin a bit more interactive, let the Players have a bit more agency or empower them to do something with it. (❌)
-    - Each character should have a goal upon completion they get extra Fate (✅)
-    - Try to get each living to 6 possibilities for more variance (❌)
-    - for the party origin maybe make a goal? (❌)
-    - Origin Ideas
-        * Heavily Indebted
-        * Cursed
+| Page | Status | What is missing | Step |
+|---|---|---|---|
+| Basic Rules | ❌ | Everything, only notes so far | 6 |
+| Classes | ❌ | Still shows the old rules | 3 |
+| Techniques | ✅ | 26 techniques, more will be added | 6 |
+| Spells | ✅ | 43 spells, Earthquake is unfinished, more will be added | 6 |
+| Equipment | ✅ | More items will be added | 6 |
 
-- Try creating some sort of party/combo mechanic if possible or maybe general party upgrades like a synergy stat (❌)
-    - maybe some combo abilities that gain benefits when used at the same time. (❌)
+### Migration from the old rules
 
-- Add complete Injury Table, with different Damage Type categories (❌)
-    - Should only happen at Deaths Door or when Unconscious or recieving damage (✅)
-    - at least 5 outcomes for each damage type (❌)
+| Content | Status | Not migrated yet |
+|---|---|---|
+| Spells | 🟡 | Lightning Spark, Shield of Faith, Steal Soul, Mutate, Quicken |
+| Techniques | 🟡 | Anticipate, Tag Team, Bodyguard, Cut of the Retreat, Shield Throw, Impale, Parry Stance, Break Neck, Masterful Prediction, Execute, Onslaught |
+| Weapons, shields, armour | ✅ | |
+| Other items | ✅ | |
+| Ammunition | 🟡 | Armour-piercing Arrow, Armour-piercing Bolt |
+| Crafting | ❌ | All |
+| Class Core Abilities | ❌ | All 6 classes |
+| Perks | ❌ | All 118 old perks, folded into one Perk Tree per class |
+| Class techniques | ❌ | Removed in v3. Useful ones can return as a technique, spell or Perk |
+| Status effects | ❌ | All |
+| Combat rules | ❌ | All |
+| Travel and hazards | ❌ | All |
+| Hybrid Abilities | ✅ | Removed on purpose, see [step 6](#spells) |
 
+Compared by name, so something on this list may already exist under a new name or may not be wanted anymore.
 
-#### Species
-- Create at least 3 more Species (❌)
-    - Species from the Water Plane? Merfolk or Turtle Creature definitfly some kind of Amphibian creature
-    - Species from the Fire Plane? Maybe some kind of Lizard creature
-- Rework traits, should just be 1 thing and  be something way more unique (❌)
+---
 
-#### Skills
-- Since skill perks are removed consider adding milestone benefits back (❌)
-    - Should be no more than 2 per Skill (6/12) but only at the end and check if they are really needed
-- Move Animal Handling into Nature (✅)
-- Rework Lore skills and remove their distinction (✅)
-    - possibly create riftlands skill (❌)
-- Add rules for aiding others in skill tests (✅)
-- remove all references to passive skills (✅)
-- make sure links to all skills are there in the text (❌)
+## Step 1: Concentration rules
 
-#### Classes
+- ✅ Define Concentration
+    - ✅ 9 spells have the [CONCENTRATION] tag and an AP cost
+    - ✅ Rules text on the Casting Spells page
+    - ✅ Replace [CONCENTRATION TEST] with [CON] [SPELL TEST] and remove the keyword
+    - ✅ Clean up the [CONCENTRATION] keyword text
+    - ✅ Show the cost next to the duration, with its own `concentration` field in the JSON
+- ❌ Check the costs during playtesting, e.g. if [CONCENTRATION] 1 is enough for Sanctuary and Fly
+- ❔ Charge X: similar to Concentration, has to spend X AP to cast the spell but it can be done over multiple turns, while concentrating
+- ❔ Ritual: multiple people can cast the spell together
+    - Charge and Ritual may not be part of the first version. Their sections stay empty until then
 
-Remove class techniques as they make more provbelms as they solve and include abilities in martial maneuvers or spells (❌)
-    - Some Abilities can also be accessed as part of Perks where it makes sense (❌)
-    - In return Class Core Abilities have to be reworked to not be a resource for using abilities but something else (❌)
+## Step 2: Combat section
 
-- Warlock: (❌)
-  - Rework Corruption to work without Class Techniques (❌)
-  - Mutations should have some visual or mental changes when the perk is taken, where a table is rolled everytime (❌)
-    - Regeneration Mutation is a bit too strong (❌)
-  - Corrutpion Limit should be changed a bit also with how it interacts with Mutations (❌)
-  - Rework Warlock Perk Tree (❌)
-  - Core Ability: (❌)
-    + Stays corruption, basically a way to gain useful bonuses at the cost of gaining corruption
-    + Corruption Limit with Mutations works the same, however should find etter way to word it.
-- Priest: (❌)
- - Rework Tides of the Aether to work without Class Techniques (❌)
- - Simplify Aether Dice notation: AD(=) -> matching AD, AD(!) -> unique AD  (❌)
- - Think whether to change it to a more flavourful Faith mechanic, where when you perform/show faith you get Dice (❌)
- - Priest should also interact the most with the Fate mechanic. (❌)
- - Core Ability (❌)
-    + Works similiar to now, perform beneficial actions to gain aether dice.
-    + Abilities for use should interact with alignment
-    + When meeting vertain amount of aether dice, potentially gain a minor passive buff.
- Rework Priest Perk Tree (❌)
-- Barbarian (❌)
-    - new maneuvers: Unspent Rage(When going unconcious can take a turn, costs lot of rage), (Reckless Abandon)  can'T dodge but gain bonuses
-    - Think if Rage can be improved to be more flavourful without being too complicated. (❌)
-    - Rework Barbarian Perk Tree (❌)
-    - Core Ability (❌)
-        + Gain Rage for similar to now
-        + Can use it to reduce damage or increase melee/thrown damage.
+### Combat Round and Initiative
+- ✅ New Initiative, mainly a version of the Shadow of the Demon Lord system
+    - ✅ Combat Round page: steps of a round, acting together, duration of effects, surprise
+    - ✅ "Seize the Initiative" as a Standard Ability
+    - ✅ Adapt texts that referred to the end of the [ROUND]: Deaths Door, [SAVE ENDS], [SAVE LOWERS], Wall Run
+- ✅ Explain that one Ability always has to resolve before something else happens, unless Reaction Abilities are used
+- ❌ Write the order of damage reduction into the rules (see `design_decisions.md`)
+- ✅ Add missing descriptions for the [ROUND] and [ROUNDS] keywords
 
-- Possibly havbe every class have the same number of class skills per level (❌)
-- Only have Class Perks and fold all other Perks in there and have Perks be part of Classes (❌)
-- Every Class gains the same amount of base skill points (❌)
-- See if perk point system needs to be kept (probably)  (❌)
+### Reactions
+- 🟡 Reactions are regular Abilities with a special Tag. They can have any cost, and only other Reaction Abilities can be used in response to one
+    - ✅ The Tag exists and is used (Evade, Parry)
+    - ❌ Rules text, including when triggers can happen
+- ❔ A character can only use one reaction at a time (if someone responds to it, they can't use another reaction)
 
-### NPCs
+### Abilities and Movement pages
+- ❌ Explain the structure of an Ability in detail: targets, range, outcomes, and that crit outcomes only trigger when they are specified
+- ❌ Explain that every creature has access to the Standard Abilities
+- 🟡 Standard Abilities
+    - ✅ Normal Move, Jump, Stand up, Dash, Escape, Running, Evade, Grapple, Seize the Initiative
+    - ❌ Environment interactions, rename to: Interaction - Quick and Interaction - Regular
+    - ❌ Opportunity Attack: regular attack that can be used as a reaction, only if an enemy leaves melee
+- ❔ Do attacks against [TOUGHNESS], [STABILITY] or [WILLPOWER] get an equivalent to Evade?
+- ❔ Shield Block can reduce damage to 0, does that fit together with Evade?
+- ❔ Do DoS have an effect on Evade or Grapple? Nothing for now
+- ❌ Add LOS Keyword to relevant abilities, add boolean field to ability
 
-- Tune down damage (❌)
-- Every Martial NPC should get access to an opportunity Attack (regular attack with REACTION that can only be used if opponent leaves melee range (with a non reaction ability)) ❌)
-- Create more templates too create interresting NPCs and have dedicated sub-types (❌)
-- Boss NPC type, grants double XP, they gain a second turn before the end of the battle round. Also access to special boss abilities depending on their Level, but only 1 Boss can exist at the same time. (❌)
-    - Second Life after dropping to 0 HP with then maybe to access to extra ability. (❌)
-    - Spawning More Enemies each Round. (❌)
-- More Interactive NPC Mechanics (❌)
-    - CD, should start on cooldown and be visible to the players (❌)
-    - Triggered Abilities that are reactions that happen on defined points and it is visible to players that a trigger exists (❌)
+### Status Effects
+- ❌ Rework Status Effects for v3 (remove Attacks, 1 [ROUND] as the general duration)
+    - ✅ Timing and duration: handled at the start of the [ROUND]
+    - Decide how conditions are removed early
+    - Rework [CRIPPLED II], it is too strong
+    - Remove redundant status effects
+    - Replace [SAVE] and [ATTRIBUTE TEST] with [D20 TEST] in their texts
+    - Clean up restrained text (Escape is already its own ability)
+    - Check that they interact properly with Evade, e.g. Daze should still allow that reaction
+    - Adapt the durations in spells afterwards, they are still often 2 [ROUNDS]
 
-### Abilities
+### Circumstances
+- ❌ Rework all circumstantial bonuses so they work without Attacks (only give a DODGE bonus)
+    - Only have 2 types of Cover: small/large
+    - Rework concealment (potentially a d100 roll)
+- ❌ Remove unneeded stuff: high ground/low ground
+- ❌ Remove cosmic damage type
+- ❔ Armour possibly needs a small buff, now that Evade and DoS exist
+- ❌ Deaths Door should have more tension
+- 🟡 You can wake up from unconscious during combat. Healing already does that, check if it is enough
 
-- add foundry icon to each ability in JSON (✅)
-    - also find way to include icon in webpage (✅)
-    - define icons at a single place in global resourecs and add npm step to copy it to other repos (❌)
-    - also define colour for each ability and define it in JSON (✅)
+## Step 3: Player classes
 
-- Consider Rework Attack/Evade with degrees of success(❌)
-    - 1 Degree of Success: DT+0-9, 2 Degree of Sucess: DT+10-19
-    - 1 Degree of Failure: DT-1-10, 2 Degree of Failure: DT-11-20
-    - Attack:  
-        * CritFail: Nothing.
-        * Fail: Halve damage for every Degree of Failure (2 Degrees=1/4).
-        * Success: Regular Damage + (Dice depending on Weapon) for every additional degree past the first one.
-        * CritSuccess: Every damage dice is rolled twice (degrees of success still apply)
-    - Evade:
-        * CritFail: Take Crit damage
-        * Fail: Take Full Damage
-        * Success: Halve damage and reduce Damage by ([DODGE]seems reasonable?) for every additional degree of success past the first one.
-        * CritSuccess: Take no Damage
-    - Armour needs to be possibly buffed a bit.
+| Class | Core Ability | Perk Tree | Description |
+|---|---|---|---|
+| Fighter | ❌ | ❌ | ❌ |
+| Barbarian | ❌ | ❌ | ❌ |
+| Rogue | ❌ | ❌ | ❌ |
+| Priest | ❌ | ❌ | ❌ |
+| Mage | ❌ | ❌ | ❌ |
+| Warlock | ❌ | ❌ | ❌ |
 
-- Ability amount should increase instead with 1 + LEVEL + (int/2) (❌)
-12
-- All abilities are now MARTIAL or SPELL Test (❌)
+### All classes
+- There are no class techniques anymore, each class only has its Core Ability and its own Perk Tree
+- ❌ Go through the old class techniques and decide which ones return as a technique, spell or Perk
+- ❌ Core Abilities can't be a resource for class techniques anymore and have to be something else
+- ❌ Each class gets its own Perk Tree, all other Perks are folded into them
+    - Show it as a tree on the website, the requirements are not clearly visible right now
+    - ❔ Similarities or common branches between classes, decide during implementation
+- ❔ See if the perk point system needs to be kept (probably)
+- ❔ Possibly have every class have the same number of class skills per level
+- ❌ Every Class gains the same amount of base skill points
+- ❌ Non-spellcasting characters should have more Fate, as they are less reliant on the cosmic plane
 
-- Remove Hybrid Abilities for now (❌)
-    - Should just be spells
+### Barbarian
+- ❌ Core Ability: Rage
+    - Gained similar to now
+    - Can be used to reduce damage or increase melee/thrown damage
+    - Think if it can be more flavourful without being too complicated
+- ❌ Rework Perk Tree
+- ❌ New techniques
+    - Unspent Rage: when going unconscious can take a turn, costs a lot of Rage
+    - Reckless Abandon: can't dodge but gain bonuses
 
-- REwork abilities to use the clear formating from foundryVTT (✅)
-    - For ongoing effects label Concentartion clearly and rework how mechanics are displayed (❌)
-    - Add LOS Keyword to relevant abilites, add boolean field to ability
+### Priest
+- ❌ Core Ability: Tides of the Aether without class techniques
+    - Works similar to now, perform beneficial actions to gain aether dice
+    - Abilities that use them should interact with alignment
+    - When meeting a certain amount of aether dice, potentially gain a minor passive buff
+    - Simplify Aether Dice notation: AD(=) -> matching AD, AD(!) -> unique AD
+- ❔ Change it to a more flavourful Faith mechanic, where you get dice when you perform/show faith
+- ❌ Priest should interact the most with the Fate mechanic
+- ❌ Rework Perk Tree
 
-- Add Standard Abilties: (❌)
-    - rename environment interactions to: Interction - Quick and Interction - Regular
+### Warlock
+- ❌ Core Ability: stays Corruption, without class techniques
+    - Basically a way to gain useful bonuses at the cost of gaining corruption
+    - Corruption Limit with Mutations works the same, but find a better way to word it
+- ❌ No Fate at all, but a substitute ability to gain Fate abilities/bonuses by gaining corruption
+- ❌ Mutations should have some visual or mental changes when the perk is taken, where a table is rolled every time
+    - Flesh out Cosmic Mutations more
+    - Regeneration Mutation is a bit too strong
+- ❌ Rework Perk Tree
 
-#### Martial Maneuvers (Techniques)
+### Fighter, Rogue, Mage
+- ❌ No notes yet, start by collecting ideas
 
-- rename Martial Maneuvers to Techniques as there are no more Class Techniques (❌)
-- Incoperate all Weapon Maneuvers in Weapons (❌)
-- More abilities that have non-combat users (❌)
+## Step 4: NPCs and npc-generator
 
-- Abilities that have not been Kept for now and need a rework (❌)
-    - Anticipate (❌)
-    - Tag Team (❌)
-    - Bodyguard (❌)
-    - Cut of the Retreat (❌)
+- ❌ Define NPC strength per level: HP, damage, defenses
+    - Goal: about 4 successful basic attacks to defeat an enemy of the same level (levels 1-5)
+    - At level 1 they have about 21 HP on average and would need about 36
+    - Tune down damage
+- ❌ Update the npc-generator to the v3 rules. It doesn't compile right now, `core_values.json` is missing
+- ❌ Every Martial NPC should get an Opportunity Attack
+- ❌ Create more templates to create interesting NPCs and have dedicated sub-types
+- ❌ Boss NPC type: grants double XP, gains a second turn before the end of the battle round. Has access to special boss abilities depending on Level, but only 1 Boss can exist at the same time
+    - Second life after dropping to 0 HP, maybe with access to an extra ability
+    - Spawning more enemies each round
+- ❌ More interactive NPC mechanics
+    - CD abilities should start on cooldown and be visible to the players
+    - Triggered Abilities: reactions that happen on defined points, visible to players that a trigger exists
+- ❔ Spell Power, to compare the strength of spells. Ideally just use the MANA spent, with NPCs having a mana equivalent on their data sheet
 
-- Ensure all there are enough Maneuvers for next campaign (❌)
-    - 4 basic for each type (❌)
-    - 2 advanced for each type (❌)
+More notes: `todo_npc_generator.md`, `npc-generator/concept.md`
 
-Maneuver Ideas:
-    - Catch/Deflect Missiles/Projectiles (❌)
+## Step 5: Adventure rules
 
-#### Spells
+### Travel
+- ❌ Simplify travel distance to work more with the mechanics below
+- ❌ One-day Travel, should be similar to Delve from Heart
+    - Only needed for: really dangerous environment, tracking something, running away from something
+    - They have to achieve a number of successes
+    - Create proper table of events that can happen (combat, sickness, ...)
+    - Events can cost supplies, STAMINA or HP
+    - XP are only rewarded for the travel day and nothing extra for combat
+    - Create set difficulty levels
+    - Rules for aborting travel
+    - Define how much distance was covered
+- ❌ Multi-day Travel, should be more role-play like
+    - Allow players to pick from events that can happen or let them roll, and they need to describe it
+        - Events are not a guaranteed result, there can be multiple conclusions
+    - One additional event affects the whole party, potentially different tables if they travel in a large group
+- ❌ Riftlands Travel (see phone notes), essentially one-day travel on steroids
+    - Difficulty relates to how deep you are inside the Riftlands
+    - Enhanced random tables, also for random locations and a civilization generator (how large, origin, how they treat strangers, ...)
+    - Arcana mishaps are more common here
+    - Specific locations are hard to get to and maybe need some sort of keys, instructions or clues, with many smaller expeditions
+    - Teleportation is special in the Riftlands
 
-- rename ARCANA to MANA, not ideal but better name (✅)
+More notes: `todo_travel.md`
 
-- Split up disciplines differently (✅)
-    - Elemental (Pyrmoancy, Hydromancy, Aeromancy, Geomancy) should be unchanged, the incompability works quite well. Maybe certain elements should emphazise certain Attributes more. (✅)
-    - Psychic(Telekinesis, Telepathy, Divintation), These are abilities that also manifest biologically in the brain, should emphasis INT (telekin), PER (divin) and CHA (telepath). (✅)
-    - Light (Restoration, Holy), Only possible for good chars, mostly need SPI (✅)
-    - Dark (Necromancy, Unholy), Only possible for evil chars, mostly need SPI (✅)
-    - Arcane is a bit too akward and doesn't really fit in there but has to exist. (✅)
-        - Transmutation will also be needed for a way to interact with magic (❌)
-            * Polymorph (INT vs CON, target can fail willingly. On Success: turn into creature for duration, On Fail: turn into creature for 1 ROUND or temporary debuffs.)
-            * Dispel Magic (make int roll, DT deterimed by mana spent to cast spell trying to dispell)
+### Hazards and resting
+- ❌ Long Rests in dangerous areas: table of dangers that is communicated to the players
+    - Should also include a non-combat or disturbed option, where maybe just something went wrong
+- ❔ Are the climbing, swimming, flying rules really necessary?
+- ❌ Remove the falling rules, only keep the damage table
 
-- Also reuse basic (16), advanced (3), master (10), transcendet (25) for spell differential (✅)
+### Chase Rules
+- ❌ Create Chase mechanic
+    - Should be very abstract but state distance in case needed
+    - Round based: a complication is rolled at the start, movement is added and chase results are resolved at the end
+    - Distance covered is based on MP and added simultaneously (special movement maybe grants extra)
+    - Set of actions that can be used during the round (tackle, improvise, ...)
+    - After X rounds it costs STAMINA for players. Without STAMINA, either reduce speed or take exhaustion
+    - Win condition for the players after X rounds (maybe based on level of enemy)
 
-- Add full Spell Failure (Magical Mishap) Table/Rework for new spell discipline (❌)
-    - add at least the level 3 entities that can appear on failure (❌)
+## Step 6: Finish started content and Basic Rules
 
-- Properly define Spell mechanics: (❌)
-    - Concentration, works fine but define it (❌)
-    - Charge X, similar to concentration has to spend X AP to cast the spell but it can be done over multiple turns and during it concentrate (❌)
-    - Upcasting: define in the upcasting in the incremental mana cost required (❌)
-    - Ritual: Mechanic that allows multiple people to cast the spell. (❌)
+### Basic Rules
+- ❌ Quick reference of the most important rules for new players
+    - Must fit on an A4 page, maybe with a printer friendly version
+    - Core gameplay: D20 TEST, adding attributes, comparing against DT
+    - How abilities work, with an attack as example, and that there are other defensive values
+    - How combat works: Initiative, being reduced to 0 HP
+    - Short overview of resting and of the Standard Abilities
+    - If there is space: riftlands travel, Fate, etc.
 
-- Rework damage of spells that need more than 5 non d6 dice at once at low levels, see design_decisions.md (✅)
-    - Fire Breath: 6d8 when upcast once with 6 SPI (✅)
-    - Unholy Pyre: 6d8 when upcast once with 6 SPI (✅)
-    - Acid Stream: 6d8 when upcast once with 6 SPI (✅)
-    - Poison Touch: 6d12 when upcast twice with 6 SPI (✅)
-    - Divine Bolt, Mind Assault: 6d8 when upcast twice with 6 SPI (✅)
-    - Rock Throw: 6d12 when upcast three times with 6 SPI (✅)
-    - Possible solution: use d6 and more flat damage instead
+### Species
+- ❌ Rework traits, should just be 1 thing and be something way more unique
+- ❌ Create at least 3 more Species
+    - From the Water Plane: Merfolk, Turtle or some other kind of amphibian creature
+    - From the Fire Plane: maybe some kind of lizard creature
 
-- Think if possible to introduce Spell Power, to compare the strength of spells. (❌)
-    - Ideally just use MANA spent and have NPCs have an mana equivalent on their data sheet
+### Character Origin
+- ❌ Describe the example Adventuring Goals (7 goals, all TODO)
+- ❌ Mutation bonus for the exotic birthplace that is marked TODO
+- ❌ Give the Players a bit more agency or empower them to do something with their Origin
+- ❌ Try to get each table to 6 possibilities for more variance
+- ❌ Remove references to Animal Handling and Lore skills, they don't exist anymore
+- ❌ Origin ideas: Heavily Indebted, Cursed
+
+### Party Origin
+- ❌ Write the page
+- ❔ Give the party a goal
+- ❔ Party/combo mechanic, or general party upgrades like a synergy stat
+    - Maybe some combo abilities that gain benefits when used at the same time
+
+### Skills
+- ❔ Milestone benefits, since skill perks are removed. No more than 2 per Skill (6/12), only at the end and if they are really needed
+- ❔ Riftlands skill
+- ❌ Remove the passive skills section, it is still shown on the Attributes and Skills page
+- ❌ Make sure links to all skills are there in the text
+
+### Extended Long Rest activities
+- 🟡 Work: activity is done, complications are missing
+- ❌ More activities
+    - Crafting (see below)
+    - Creating a work of art
+    - Research/study
+    - Community service
+    - Spend time with loved ones
+    - Go undercover
+    - Improve relations with faction
+    - Religious service
+    - Carousing
+    - Entertainment
+    - Medical services that speed up healing
+    - Magical experiments
+
+### Injuries and Death
+- 🟡 Injury tables, at least 5 outcomes for each of the 10 damage types
+    - 🟡 Fire: 4 of 8 entries are written
+    - ❌ Physical, frost, corrosive, sonic, electric, poison, psychic, holy, unholy
+- ❌ Resurrection rules and penalties
+
+### Spells
+- ❌ Finish Earthquake
+- ❌ More transmutation spells, needed for a way to interact with magic. The discipline also has no description yet
+    - Polymorph (INT vs CON, target can fail willingly. Success: turn into creature for duration, Fail: turn into creature for 1 ROUND or temporary debuffs)
+- ❌ Descriptions of Aeromancy and Geomancy are swapped
+- ❌ Spells that specifically "reclaim areas" (Saints Reclamation or something)
+- ❌ Decide on the old spells that are not migrated, see [Migration](#migration-from-the-old-rules)
+- ❔ Bring back Hybrid Abilities as spells: Ignite Blade, Flying Slash, Booming Strike, Smite, Unholy Smite, Telekinetic Weapon, Teleport Strike
+
+### Spell Failures
+- 🟡 Spell Failure table: results 14-16 and 26-28 are missing
+- 🟡 Discipline effects: only Pyromancy is written
+- ❌ Add at least the level 3 entities that can appear on failure
+
+### Techniques
+- 🟡 Ensure there are enough Techniques for the next campaign: 4 basic and 2 advanced for each type
+    - Currently in total: Agile 8, Brawl 6, Leader 6, Fortitude 4, Tactical 2
+- ❌ More abilities that have non-combat uses
+- ❌ Decide on the old techniques that are not migrated, see [Migration](#migration-from-the-old-rules)
+    - Need a rework: Anticipate, Tag Team, Bodyguard, Cut of the Retreat
+- ❌ Idea: Catch/Deflect Missiles/Projectiles
 
 ### Equipment
+- ❌ Supplies text on the Equipment page
+- ❌ Mace is missing a level 1 ability
+- ❌ Don't roll randomly for starting equipment, also figure out good prices and starting gold/equipment
+- ❌ Staffs: each staff has 1 ability with charges, needs MANA to charge
+- ❌ Robes, they do not work while wearing armour
+    - Common starting robes, +1 to Spell Cast Test for the relevant spell discipline
+- ❔ Re-evaluate set bonus, maybe let those items just be cosmetic at first
+- ❌ Masterwork/higher tier should be separate items instead of just upgrades somewhere in the rules
+    - What to do with crude?
+- ❌ Missing items
+    - Candle, Lantern, Spyglass
+    - Ink and Pen, Paper/Parchment, Book with various variants
+    - Ring, Tea Leaves
+    - Everything from Goods and Services that makes sense
+- ❌ Trinket Table
+- ❌ Loot Tables and loot items
+    - Broad categories that can represent loot from monsters (e.g. Nature/Death/Hides, Tier should be equal to NPC level)
 
-- Rebalance Weapons to have Maneuvers (✅)
-    - More Maneuvers should be unlocked with Martial Level so spellcasters have not immediate access to them. (✅)
-    - Add Opportunity Attacks to Weapons, just regular attacks that can be used as reaction only if an enemy leaves melee (❌)
-- Don't roll randomly for starting equipment, also figure out what good prices should be and starting gold/equipment (❌)
+### Crafting and Magic Items
+- ❌ Add a page to the Rules Reference and remove both sections from the Equipment page
+- ❌ Crafting as an Extended Long Rest activity
+    1. Choose an item, which requires an amount of crafting points (a time unit), materials and maybe additional special requirements. The relevant skill needs to at least equal the item tier.
+    2. Each activity cycle a [D20 TEST] is made with Attribute + relevant Skill. The result yields a number of crafting points and maybe reduced cost and/or additional benefits for the item.
+    3. When enough crafting points have been accumulated the item is crafted.
+    - Time units should be based on item tier: base cost item tier = time units
+- ❌ Simple item crafting: Tier 1 items can be crafted within a single day
+- ❌ Magic Items: various enchantments and bonuses
 
-- maneuvrepenalty should only nerf dodge (✅)
+### Setting and theme
+- ❌ Big picture: versus the encroaching Riftlands/Chaos/Cosmos. Also determine how far the world is in danger
+- ❌ Emphasise the need to grow powerful, as the world is so hostile that everyone will otherwise perish
+    - Individuals who get too powerful gain other flaws, which stops them from saving the world
 
-- Add Staffs:
-    - each staff has 1 ability that has charges with max charges that need arcana too charge (❌)
-- Add Robes, they do not work while waring armour (❌)
-    - Common starting robes, +1 to Spell cast test for the relevant spell discipline (❌)
+### Website and formatting
+- ❌ Equipment overview: cost filter (numeric) and tier filter
+- ❌ Make more things collapsible for easier navigation (already possible for equipment abilities)
+- ❌ Check where info and additional explainer boxes might be needed
+- ❌ Add certain key values and formulas as a sidebar
+- 🟡 Use [FIELD] instead of meters for ranges. Leftovers: Create Object, sizes, Torch
+- ❔ Replace/add keywords with icons to make it more clear (HP: red heart, THP: blue heart, DR: shield)
+- ❌ Fill in the Useful Tables page
 
-- Instead of Rations just have a supplies count/item (✅)
+## Step 7: Clean up old rules
 
-- rework Shields (✅)
+- ❌ Remove old data from `common_resources` once it is migrated: `adventuring`, `classes`, `combat`, `equipment`, `hybrid_abilities`, `martial_maneuvers`, `perks`, `spells`
+    - The npc-generator and Foundry might still use some of it, check before deleting
+- ❌ Remove old pages and components from rules-reference (hybrid abilities, martial maneuvers, perk search, old rules pages)
+- ❌ Remove old wording: "Maneuvers" in the upcasting text and the MARTIAL TEST keyword, the outdated [MARTIAL DAMAGE] keyword
+- ❌ Move sizes away from the player rules
+- ❌ Clear the TODO lists: `todo_rules.md`, `todo_travel.md`, `todo_npc_generator.md`, `todo_foundry_vtt.md`
+- ❌ Verify all console errors are gone
 
-- re-evaluate set bonus (❌)
-    - maybe let those items just be cosmetic at first (❌)
+## Step 8: Foundry
 
-- Add a Trinket Table (❌)
+- ❌ Implement a new TypeScript system from scratch, based on the v3 rules
+- 🟡 Icons are defined once in `common_resources` and copied to the other projects
+    - ✅ rules-reference
+    - ❌ Foundry
 
-- masterwork/higher tier should be separate items instead of just upgrades somewhere in rules (❌)
-    - what to do with crude (❌)
+More notes: `todo_foundry_vtt.md`
 
-- Overview changes (❌)
-    - Add cost filter (numeric) for equipment overview (❌)
-    - add tier filter (❌)
+---
 
-- Add missing Items: (❌)
-    - Candle
-    - Lantern
-    - Spyglass
-    - Ink and Pen
-    - Paper/Parchment
-    - Book with various variants
-    - Ring
-    - Everything from Goods and services that makes sense
-    - Tea Leaves
+## Done
 
-Add various Loot Items (❌)
-    - Various broad category that can represent loot from Monsters (e.g. Nature/Death/Hides, Tier should be equal to npc level)
+### Rules
+- ✅ Fate mechanic: reroll, 2 extra AP, reduce damage, natural 20, with a limit per Extended Long Rest
+- ✅ Adventuring Goal for each character, which grants extra Fate
+- ✅ Injuries only happen at Deaths Door or when dropping to 0 HP
+- ✅ Extended Long Rest takes at least 1 week, with one activity per week, outcomes by D20 TEST and complications
+- ✅ Move Animal Handling into Nature, rework Lore skills and remove their distinction
+- ✅ Rules for aiding others in skill tests
+- ✅ Introduction and Core Gameplay, without Attacks and with "everything is an ability"
 
-Add Crafting Rules: (❌)
-    - Extended Long Rest Activity: (❌)
-        1. Start of Acitivity Choose Item which requires an amount of crafting points (a time unit) and materials and maybe additional special requirements, Additional requirement: relevant skill needs to at least equal item tier.
-        2. Each Activiy Cycle a [D20 TEST] has to be made with Attribute + relevant Skill, the result yields a number of crafting points and maybe potentially reduce cost and/or additional benefits for the item.
-        3. When enough crafting points have been accumulated the item is crafted
-    - Simple Item crafting (❌)
-        Tier 1 Items can be crafted within a single day.
-    - Time Units should be based on Item Tier
-        Base cost Item Tier = Time Units.
+### Abilities
+- ✅ New ability format from Foundry, with icon and colour for each ability
+- ✅ Everything is a MARTIAL or SPELL TEST
+- ✅ Degrees of Success for weapons, techniques and spells
+- ✅ Evade and Grapple as Standard Abilities
+- ✅ Number of known abilities is 1 + MARTIAL/SPELL LEVEL + (INT / 2)
+- ✅ Hybrid Abilities removed for now
 
-Magic Items:
-    - various enchantments and bonuses whcih basically
+### Techniques and weapons
+- ✅ Martial Maneuvers renamed to Techniques
+- ✅ Weapon Maneuvers are part of the weapons, more are unlocked with MARTIAL LEVEL
+- ✅ Martial damage is part of the ability, the old damage table is removed
 
-### Combat Mechanics
+### Spells
+- ✅ ARCANA renamed to MANA
+- ✅ New disciplines: Elemental, Psychic, Light, Dark, Arcane
+- ✅ Spell difficulty reuses basic (16), advanced (3), master (10), transcendent (25)
+- ✅ Spell Cast Test, components and upcasting. Each spell states its upcast cost
+- ✅ No spell needs more than 5 non-d6 dice at once at low levels
+- ✅ Dispel Magic
 
-- Try out different Initiative mechanics, mainly copy a version of the shadow of the demon lord system (❌)
-    - essentially, monsters always go first, players can go first if they use a 1 AP Ability "Seize the Initiative" (❌)
-    - also requires new reactions. Reactions now are regular Abilities that have a keyword. They can have any cost and only other reaction abilities can be used in response to a reaction ability (❌)
-    - also requires all turn based ability to change so that they last until end of a round. (❌)
-    - Also all Status Efffects trigger at the start of the round (❌).
-    - Suprised Creatures: can't use Reaction Abilities and their AP is reduced by 1. Also can't use Seize the Initiative (❌)
-- Rework Reactions, these are now special Abilities with a special Tag. (❌)
-    - consider a character only being able to use one reaction at a time (i.e. if they are using a reaction and someone responds they can't use another reaction)  (❌)
+### Equipment
+- ✅ Weapons, shields, armour, ammunition, consumables, tools and other items in the new format
+- ✅ Shields reworked
+- ✅ Maneuver penalty only affects DODGE
+- ✅ Supplies instead of Rations
 
-- Remove cosmic damage type (❌)
-- Deaths Door should have more tension (❌)
-- Rework all circumstancial bonuses so it works with ther not being any attacks (only give DODGE bonus) (❌)
-    - Only have 2 types of Cover small/large (❌)
-    - rework concealment to work with new impl (potentially make a d100 roll)  (❌)
-- Remove unneded stuff: high ground/low gound (❌) 
-- You can wake up from unconcious during combat (❌) 
+### Website
+- ✅ Character creation on a separate page from the rules
+- ✅ Keyword processor uses the new JSON
+- ✅ Only [D20 TEST], [MARTIAL TEST] and [SPELL TEST] as keywords for tests, [SAVE] is gone from the v3 texts
+- ✅ Filter by tags and sorting
+- ✅ Reference abilities directly in text, with a preview
 
-- Rework Status Effects so they work with changes to remove Attacks (❌)
-    - remove reduntant status effect (❌)
-    - clean up restrained text and make escape it's own ability (❌)
-    - damage/heal status effects apply at the end of each ROUND (❌)
-    - Check that status effects interact properly with the Evade Ability, e.g. Daze should still allow that reaction. (❌)
-    
-### Adventure Mechanics
+---
 
-- Are the climbing, swimming, fyling rules really necesarry? (❌)
-- Remvoe that Falling stuff, just have the damage table remaining (❌)
-- travel distance should be reworked to be simpler and work more with the travel mechanics below (❌)
+## Playtest feedback
 
-- For Long Rests in dangerous area, generate a table that is communicated to the players for long rest dangers (❌)
-    - should also include a non-combat or distrubt option, just maybe something went wrong
+From the first ~10 sessions, the reason for v3. Not a task list.
 
-- Extended Long Rest should be 1 week minimum (✅)
-    - one activity can be choosen each week (✅)
-    - complications should be a thing (✅)
-    - each table should have an outcome depending on a d20 test. (✅)
-    - add possibilities for stuff to do which the players can pick and choose (❌)
-        - crafting  (❌)
-        - creating a work of art (❌)
-        - research/study (❌)
-        - community service (❌) 
-        - spend time with loved ones (❌)
-        - Work (Tool, Medicine or smth else) (❌)
-        - go undercover (❌)
-        - improve relations with faction (❌)
-        - religous service (❌)
-        - carousing (❌)
-        - entertainment (❌)
-        - medical servies that speed up healing (❌)
-        - magical experiments (❌)
+### Things that work well
 
-- Proper travel mechanic that includes the following: (❌)
-    - One day Travel mechanic, should be similar to Delve from Heart (❌)
-        - Only needed in the followign circumstances: Really dangerous environment, tracking something, running away from someting
-        - Bad events can have consequences that they loose supplies
-        - They have to achieve a number of success
-        - Events that can happen 
-        - Traveling can reduce stamina/hp depending on events 
-        - Create proper table of what can happen (combat, sickness, ...)
-        - XP are only rewarded for the travel day and nothing extra for combat
-        - Create set Difficulty Levels
-        - rules for aborting travel
-        - should define how much distance was covered
-    - Multi-day Travel, which should be more role-play like (❌)
-        - Allow players too pick from Events that can happen or let them roll and they need to describe it.
-            - Each Event is not a garantueed result, there can be multiple concluions
-        - Additionally there is one event affecting the whole party, potentially different tables if they travel in a large group.
-    - Riftlands Travel (❌)
-        - see phone notes, essentially one-day travel mechanic on steriods
-        - the difficulty relates to how deep you are inside the riftlands
-        - enahnced random tables, also tables for random locations and civilizations genreator (how large, origin, how they treat strangers, ...)
-        - arcana mishaps are more common here
-        - specific locations are hard to get too and maybe need some sort of keys or instructions or clues with many smaller expeditions.
-        - teleporation is special in riftlands
+- Attributes are fine, also balance with skill points works well.
+- Making most abilities also do something on fail is quite good.
+- Martial Damage rework seems OK.
+- Spell casting system also seems ok. It is a bit cumbersome, but they can't cast that many spells so it's ok.
+- Fixed NPC rolls do make some stuff quite easy.
+- The Ability structure/formatting implemented in FoundryVTT, clearly spelling out the Check and the results separately, is good.
+- That everything is an ability should stay.
+- Introducing tags didn't come up much but very much makes sense.
+- I like how surprise works.
+- NPC compactness works quite well.
+- Deaths Door is definitely cool but there should be more tension with it.
+- I am happy with only 4 defensive values.
 
-- Add various Loot Tables
+### Things that don't work so well
 
-### Other
-
-- Of a lore and game perspective make sure to emphasis the need to grow powerful as the world is so hostile that everyone will otherwise perish (❌)
-    - which also means that the individuals who get to powerful gain other flaws which stops them from saving the world (❌)
-
-- Make items collapsable/hidden for easier navigation (❌)
-
-- Rework keyword processor logic to use the new json (✅)
-    - Clear up if TOUGHNESS TEST or SAVE should be used for keywords.
-
-- when referencing abilities, have a small preview of the ability (❌)
-
-- Cosmic Mutations should be fleshed out more. (❌)
-
-- Move Player Character creation to separate page from Rules (✅)
-
-- Allow more filter options for Abilities (❌)
-    - Filter for Tags: Reaction, Attack, Move (✅)
-    - add more tags: Heal? (✅)
-    - Add sorting (✅)
-
-- Remove initial page and keywords since ATTACK is getting removed (❌)
-    - remove degree of success/failure part (❌)
-    - mention that everything is an ability (❌)
-
-- Create Chase Mechanic (❌)
-    - should be very abstract but state distance in case needed
-    - distance covered should be based on MP and all are added simultaneously at the end of the round. (in case of special movement maybe grant extra move)
-    - should be round based and at the start a complication is rolled and at the end the movement is added and any chase reults are resolved.
-    - There should be a set of actions that can be used during the round (tackle, imrpovise, ...)
-    - after x rounds should cost stamina for players and if no stamina, either reduce speed or take exhaustion
-    - there should be a win condition for the players after X rounds (maybe based on level of enemy)
-
-- Clear TODO lists (❌)
- - Size should be moved away from player rules (❌)
-
-- Fomratting changes (❌)
- - Check where Info and additional explainer boxes might be needed (❌)
- - add certain key values and formulas as a sidebar. (❌)
- - instead of range in meters use [FIELD] to designate ranges (❌)
- - add feature to reference Abilities directly (❌)
- - replace/add keywords with icons to make it more clear (HP: red heart, THP: blue heart, DR: shield)
-
-- Verify all console errors are gone (❌)
+- Still too complicated.
+- The system also lacks a bit of flavour.
+- Too many Perks.
+- Still not happy with Hybrid Abilities.
+- Weapon choices are very boring.
+- A fate/inspiration mechanic is missing very much.
+- Movement is quite complicated for players, but hopefully that's just a learning thing.
+- The spell disciplines felt quite awkward, especially since the manipulation feels a bit too much "like the rest".
+- The requirements are not clearly visible, a skill tree would be better.
+- Did not get to test shields.
+- Alignment does not matter as much as I would maybe like.
+- Class techniques are kinda problematic for designing, as it is difficult to split between spells/martial maneuvers, and there are lots of redundant abilities.

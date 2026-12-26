@@ -479,7 +479,7 @@
         ],
         "push": {
             "cost": "1 [STAMINA]",
-            "effect": "Roll 1 additional d6 for the damage."
+            "effect": "Roll [MARTIAL DICE] additional d6 for the damage."
         }
     },
     {
@@ -1910,7 +1910,7 @@
         ],
         "push": {
             "cost": "1 [STAMINA]",
-            "effect": "Roll 1 additional d8 for the damage."
+            "effect": "Roll [MARTIAL DICE] additional d8 for the damage."
         }
     },
     {
@@ -2288,7 +2288,7 @@
         ],
         "push": {
             "cost": "1 [STAMINA]",
-            "effect": "Roll 1 additional d8 for the damage."
+            "effect": "Roll [MARTIAL DICE] additional d8 for the damage."
         }
     },
     {
@@ -2774,7 +2774,7 @@
         ],
         "push": {
             "cost": "1 [STAMINA]",
-            "effect": "Roll 1 additional d8 for the damage."
+            "effect": "Roll [MARTIAL DICE] additional d8 for the damage."
         }
     },
     {
@@ -3294,7 +3294,7 @@
         ],
         "push": {
             "cost": "1 [STAMINA]",
-            "effect": "Roll 1 additional d6 for the damage."
+            "effect": "Roll [MARTIAL DICE] additional d6 for the damage."
         }
     },
     {
@@ -3937,7 +3937,7 @@
         ],
         "push": {
             "cost": "1 [STAMINA]",
-            "effect": "Roll 1 additional d6 for the damage."
+            "effect": "Roll [MARTIAL DICE] additional d6 for the damage."
         }
     },
     {

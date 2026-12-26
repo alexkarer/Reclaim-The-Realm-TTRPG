@@ -56,13 +56,7 @@
     {
         "name": "CONCENTRATION",
         "displayName": "CONCENTRATION",
-        "description": "'CONCENTRATION', 'Abilities with these keywords need to activly maintained by the caster. They are listed with a number which denotes how much [AP] they need to spend to maintain the ability, if they are not able to spend the [AP] the ability ends.', 'concentration-test",
-        "link": ""
-    },
-    {
-        "name": "CONCENTRATION TEST",
-        "displayName": "CONCENTRATION TEST",
-        "description": "'CONCENTRATION TEST', '[SPELL TEST]. A Concentration Test determines if you can maintain focus on a spell while external factors attempt to disrupt it. A [CONCENTRATION TEST] is made by rolling a d20 and adding your Concentration Bonus, which is calculated the following way: [CON] + [SPELL LEVEL]', 'concentration-test",
+        "description": "This spell has to be actively maintained. The number is the amount of AP you have to spend at the start of each ROUND to do so, otherwise the spell ends. Receiving damage can break your concentration.",
         "link": ""
     },
     {
@@ -86,13 +80,13 @@
     {
         "name": "ROUND",
         "displayName": "ROUND",
-        "description": "TODO",
+        "description": "Combat is divided into rounds, in which everyone involved can act once. Durations are counted at the start of each ROUND.",
         "link": ""
     },
     {
         "name": "ROUNDS",
         "displayName": "ROUNDS",
-        "description": "TODO",
+        "description": "Combat is divided into rounds, in which everyone involved can act once. Durations are counted at the start of each ROUND.",
         "link": ""
     },
     {
@@ -158,13 +152,13 @@
     {
         "name": "SAVE ENDS",
         "displayName": "SAVE ENDS",
-        "description": "The target can repeat the SAVE at the end of each of the ROUND ending all effects of the ability on a sucess",
+        "description": "The target can repeat the D20 TEST at the start of each ROUND, before the effects are applied. On a success all effects of the ability end.",
         "link": ""
     },
     {
         "name": "SAVE LOWERS",
         "displayName": "SAVE LOWERS",
-        "description": "The target can repeat the SAVE at the end of each of the ROUND and on a success lowers the condition by a tier or removes it if it was already the lowest tier.",
+        "description": "The target can repeat the D20 TEST at the start of each ROUND, before the condition is applied. On a success the condition is lowered by a tier or removed if it was already the lowest tier.",
         "link": ""
     },
     {

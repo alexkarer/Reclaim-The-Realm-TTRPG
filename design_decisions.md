@@ -24,6 +24,7 @@ Status: **Decided** (current goal), **Proposed** (not agreed yet), **Open** (que
 ### Dice at the table (Decided)
 - Players should not have to roll more than **5 dice other than d6 at once**. Most people only own several d6 and d20.
 - At levels 1-5 this should never happen in regular play. Exceptions from level 10 are fine (e.g. Dual Strike).
+- Pushed two-handed Heavy Attacks (d8) also exceed it from [MARTIAL LEVEL] 10, with 7d8. That is accepted.
 - This includes pushed and upcast abilities. The second roll of a critical success counts separately, since the same dice can be rolled again.
 - Spells that would break the limit keep their own dice for the base damage and add d6 when upcast (e.g. Fire Breath: d8, then + 2 + ([SPI] / 3) * d6 per upcast). The average damage stays about the same.
 
@@ -39,6 +40,8 @@ Status: **Decided** (current goal), **Proposed** (not agreed yet), **Open** (que
 - A Warlock only reaches [MARTIAL LEVEL] 4 at the maximum [LEVEL] of 12, so they never gain a second die. That is accepted for now.
 - The extra dice keep the dice at roughly half of the damage. With a single die it would drop to about a quarter at level 12.
 - Proposed: stronger abilities add weapon dice and/or [STR] a second time instead of multiplying the whole damage by 2 or 3. That multiplication is what makes the current damage too high. They still have to beat basic attacks per [AP].
+- **Decided:** pushing a Heavy Attack, Powershot or Backstab adds [MARTIAL DICE] weapon dice. A single die was worth 24% more damage at level 1 but only 12% at level 10, so pushing lost its value.
+- Dual Strike only adds 1d4 when pushed: it would roll 6d4 from level 5, and it already is the strongest 2 [AP] attack.
 - Rejected: `([STR]/2) * die`. Every [STR] below 4 dealt the same single die, damage jumped at certain values, and it needed more dice.
 
 ### Crossbow (Decided)
@@ -56,6 +59,12 @@ Take the full incoming damage, including all buffs and debuffs of the attacker, 
 
 Reason: armour only has to stop what is left of a glancing blow.
 
+## Tests
+
+### Only three keywords for tests (Decided)
+- [D20 TEST], [MARTIAL TEST] and [SPELL TEST]. Earlier versions had separate keywords for saves, attacks and attribute tests, which bloated the rules.
+- What is added to the test is written in front of it: [TOUGHNESS] [D20 TEST] instead of a [TOUGHNESS] [SAVE], [CON] [SPELL TEST] instead of a [CONCENTRATION TEST].
+
 ## Degrees of Success
 
 ### General (Decided, if the mechanic is introduced)
@@ -66,6 +75,8 @@ Reason: armour only has to stop what is left of a glancing blow.
 ### Effect of an extra degree (Decided)
 - On a success, every full 10 points above the [DT] grant 1 DoS (Degree of Success). A normal success has 0, so "per DoS" always means the bonus.
 - Each DoS: + [STR] damage for martial abilities, + [SPI] damage for spells.
+- Strong abilities can grant more. Dismember adds 3 * [STR] per DoS, the same factor as its normal damage: it costs 4 [AP] and 1 [STAMINA], and + [STR] would only be about 16% of its damage.
+- Heavy Attacks keep + [STR] per DoS even though they add 2 * [STR] to their damage. As level 1 abilities they don't need to scale that aggressively.
 - A flat bonus needs no extra roll, which keeps abilities with several targets quick. It is not doubled by critical successes.
 - Abilities list the bonus as a separate outcome ("Per DoS"), not inside the damage formula. Abilities without a bonus don't mention it.
 
@@ -77,11 +88,33 @@ Reason: armour only has to stop what is left of a glancing blow.
 - Critical effects are optional: an ability without one treats a critical success as a normal success. Damage abilities with a test should normally have one, including area spells.
 - A critical success grants no extra DoS. A natural 20 often reaches one anyway.
 
+## Combat Round
+
+### Fixed steps instead of rolled initiative (Decided)
+- Start of the [ROUND], Seize the Initiative (1 [AP]), NPCs act, remaining players act. Acting first is a choice that costs something, not a dice roll.
+- There is no separate step for the end of the [ROUND], because durations and effects are handled at the start.
+- Surprised characters can't use reactions, except for Evade. Without it they would take full damage from every attack, which is too dangerous at low levels.
+- [SAVE ENDS] and [SAVE LOWERS] are rolled before the effect is applied, so a success also prevents its damage for that [ROUND].
+- Wall Run lasts until the start of the next [ROUND], so that teammates who act later can still help.
+- Players choose their order freely and can alternate their Abilities, which encourages teamwork. Abilities still resolve one after another to keep the rules clear.
+- NPCs with the same stats act as a group, so the GM has less to track. Groups with a lower [LEVEL] act first, this can change after playtesting.
+
+## Concentration
+
+### Several spells at once (Decided)
+- Concentrating on several spells is allowed. The limit is the [AP] needed to maintain them: more than 2 powerful spells at once should be very hard in practice.
+- The [AP] are paid at the start of each [ROUND], when status effects are handled as well.
+- [CONCENTRATION] 0 therefore has to be used sparingly, because it has no such limit.
+- The costs of the individual spells are a starting point and get adjusted after playtesting, since the effect of spending [AP] every [ROUND] is hard to judge in advance.
+- Taking damage is the counterpart: one failed [CON] [SPELL TEST] ends all of these spells at the same time.
+- Damage reduced to 0 needs no test. The [DT] would be 5, which almost every caster passes automatically, since there is no critical failure.
+
 ## Conditions
 
 - **Decided:** conditions generally last 1 full [ROUND]. Status effects are handled at the start of the [ROUND].
 - **Decided:** the current status effects don't follow the v3 design yet and have to be reworked. [CRIPPLED II] is too strong.
-- **Open:** how the duration is counted down and how conditions are removed.
+- **Decided:** at the start of a [ROUND] each effect is applied and its duration reduced by 1. If the duration is already 0, the effect ends instead. A duration of 1 therefore covers the rest of the current [ROUND] and the whole next one, no matter when it was applied.
+- **Open:** how conditions are removed early.
 
 ## NPCs
 
